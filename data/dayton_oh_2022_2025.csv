@@ -1,0 +1,1106 @@
+﻿OBJECTID,Incident_Type,Date_Occurred,Date_Received,File_Number,Investigation_Status,Disposition,Citizen_Arrested,UseOfForce_Reason,Citizen_Injured,Officer_Injured,Cit_Infl_Assmt,Report_Type,Sex,Race,Citizen_Age,Year,Force_Used
+1,Use of force,2022-01-01T05:00:00,2022-01-01T05:00:00,IA2022-0002,Completed,Exonerated,Yes,Fleeing,Yes,No,Drugs,Complainant,Male,White,26-35,2022,Taser
+2,Use of force,2022-01-02T05:00:00,2022-01-02T05:00:00,IA2022-0005,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,White,36-45,2022,Physical Force
+3,Use of force,2022-01-02T05:00:00,2022-01-02T05:00:00,IA2022-0005,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,White,36-45,2022,Taser
+4,Use of force,2022-01-02T05:00:00,2022-01-02T05:00:00,IA2022-0005,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,White,36-45,2022,Physical Force
+5,Use of force,2022-01-12T05:00:00,2022-01-12T05:00:00,IA2022-0017,Completed,Exonerated,Yes,Non-Compliance,No,No,Alcohol,Complainant,Male,White,36-45,2022,Taser
+6,Use of force,2022-01-09T05:00:00,2022-01-09T05:00:00,IA2022-0015,Completed,Exonerated,No,Non-Compliance,Yes,No,Alcohol,Complainant,Male,White,18-25,2022,Physical Force
+7,Use of force,2022-01-23T05:00:00,2022-01-23T05:00:00,IA2022-0042,Completed,Partially Sustained,Yes,Fleeing,No,No,Alcohol,Complainant,Male,Black,36-45,2022,Taser
+8,Use of force,2022-01-23T05:00:00,2022-01-23T05:00:00,IA2022-0082,Completed,Partially Sustained,Yes,Non-Compliance,Yes,No,Alcohol,Complainant,Male,Black,18-25,2022,Physical Force
+9,Use of force,2022-01-19T05:00:00,2022-01-19T05:00:00,IA2022-0024,Completed,Exonerated,Yes,Combative,Yes,No,Alcohol,Complainant,Male,White,46-55,2022,Physical Force
+10,Use of force,2022-01-13T05:00:00,2022-01-13T05:00:00,IA2022-0019,Completed,Exonerated,No,Non-Compliance,No,No,Unknown,Complainant,Female,Black,26-35,2022,Physical Force
+11,Use of force,2022-01-28T05:00:00,2022-01-28T05:00:00,IA2022-0039,Completed,Exonerated,Yes,Combative,Yes,No,Alcohol,Complainant,Male,Black,36-45,2022,Taser
+12,Use of force,2022-02-05T05:00:00,2022-02-05T05:00:00,IA2022-0089,Completed,Exonerated,Yes,Combative,Yes,No,None detected,Complainant,Male,White,18-25,2022,Taser
+13,Use of force,2022-02-05T05:00:00,2022-02-05T05:00:00,IA2022-0089,Completed,Exonerated,Yes,Combative,Yes,No,None detected,Complainant,Male,White,18-25,2022,Physical Force
+14,Use of force,2022-01-28T05:00:00,2022-01-28T05:00:00,IA2022-0038,Completed,Exonerated,Yes,Combative,Yes,No,Alcohol,Complainant,Male,Black,36-45,2022,Taser
+15,Use of force,2022-02-06T05:00:00,2022-02-06T05:00:00,IA2022-0174,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,0-17,2022,Canine
+16,Use of force,2022-01-31T05:00:00,2022-01-31T05:00:00,IA2022-0044,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,26-35,2022,Physical Force
+17,Use of force,2022-02-02T05:00:00,2022-02-02T05:00:00,IA2022-0052,Completed,Exonerated,Yes,Combative,Yes,Yes,None detected,Complainant,Male,White,>55,2022,Taser
+18,Use of force,2022-02-02T05:00:00,2022-02-02T05:00:00,IA2022-0052,Completed,Exonerated,Yes,Combative,Yes,Yes,None detected,Complainant,Male,White,>55,2022,Physical Force
+19,Use of force,2022-02-02T05:00:00,2022-02-02T05:00:00,IA2022-0052,Completed,Exonerated,Yes,Combative,Yes,Yes,None detected,Complainant,Male,White,>55,2022,Taser
+20,Use of force,2022-02-10T05:00:00,2022-02-10T05:00:00,IA2022-0062,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,White,36-45,2022,Taser
+21,Use of force,2022-02-05T05:00:00,2022-02-05T05:00:00,IA2022-0075,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,18-25,2022,Taser
+22,Use of force,2022-02-02T05:00:00,2022-02-02T05:00:00,IA2022-0083,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Unknown,Complainant,Male,Black,18-25,2022,Taser
+23,Use of force,2022-02-12T05:00:00,2022-02-12T05:00:00,IA2022-0099,Completed,Exonerated,Yes,Fleeing,Yes,Yes,Unknown,Complainant,Male,White,26-35,2022,Taser
+24,Use of force,2022-02-22T05:00:00,2022-02-22T05:00:00,IA2022-0101,Completed,Partially Sustained,Yes,Combative,No,No,None detected,Complainant,Female,Black,26-35,2022,
+25,Use of force,2022-02-22T05:00:00,2022-02-22T05:00:00,IA2022-0101,Completed,Partially Sustained,Yes,Combative,No,No,None detected,Complainant,Female,Black,26-35,2022,Pepper Spray
+26,Use of force,2022-02-10T05:00:00,2022-02-10T05:00:00,IA2022-0094,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,White,26-35,2022,Taser
+27,Use of force,2022-02-22T05:00:00,2022-02-22T05:00:00,IA2022-0071,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Unknown Drugs,Complainant,Male,White,18-25,2022,Physical Force
+28,Use of force,2022-02-22T05:00:00,2022-02-22T05:00:00,IA2022-0071,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Unknown Drugs,Complainant,Male,White,18-25,2022,Physical Force
+29,Use of force,2022-02-20T05:00:00,2022-02-20T05:00:00,IA2022-0079,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Unknown,Complainant,Male,White,36-45,2022,Other Less Lethal Munit
+30,Use of force,2022-02-09T05:00:00,2022-02-09T05:00:00,IA2022-0103,Completed,Exonerated,No,Self-Harming Behavior,Yes,No,Mentally unstable,Complainant,Male,Black,26-35,2022,Taser
+31,Use of force,2022-03-01T05:00:00,2022-03-01T05:00:00,IA2022-0211,Completed,Partially Sustained,No,Non-Compliance,Yes,No,Unknown,Complainant,Female,White,36-45,2022,Physical Force
+32,Use of force,2022-02-24T05:00:00,2022-02-24T05:00:00,IA2022-0107,Completed,Exonerated,Yes,Combative,Yes,No,Mentally unstable,Complainant,Male,White,26-35,2022,Taser
+33,Use of force,2022-02-24T05:00:00,2022-02-24T05:00:00,IA2022-0107,Completed,Exonerated,Yes,Combative,Yes,No,Mentally unstable,Complainant,Male,White,26-35,2022,Taser
+34,Use of force,2022-03-10T05:00:00,2022-03-10T05:00:00,IA2022-0190,Completed,Partially Sustained,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Physical Force
+35,Use of force,2022-03-10T05:00:00,2022-03-10T05:00:00,IA2022-0190,Completed,Partially Sustained,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Physical Force
+36,Use of force,2022-02-26T05:00:00,2022-02-26T05:00:00,IA2022-0108,Completed,Partially Sustained,Yes,Combative,Yes,No,Alcohol,Complainant,Female,Black,26-35,2022,Physical Force
+37,Use of force,2022-02-26T05:00:00,2022-02-26T05:00:00,IA2022-0108,Completed,Partially Sustained,Yes,Combative,Yes,No,Alcohol,Complainant,Female,Black,26-35,2022,Physical Force
+38,Use of force,2022-03-14T04:00:00,2022-03-14T04:00:00,IA2022-0221,Completed,Exonerated,Yes,Combative,Yes,No,None detected,Complainant,Male,White,0-17,2022,Physical Force
+39,Use of force,2022-03-15T04:00:00,2022-03-15T04:00:00,IA2022-0184,Completed,Exonerated,Yes,Fleeing,No,No,None detected,Complainant,Male,Black,26-35,2022,Taser
+40,Use of force,2022-03-08T05:00:00,2022-03-08T05:00:00,IA2022-0151,Completed,Exonerated,Yes,Combative,Yes,No,Unknown,Complainant,Male,White,26-35,2022,Physical Force
+41,Use of force,2022-03-20T04:00:00,2022-03-20T04:00:00,IA2022-0154,Completed,Exonerated,Yes,Fleeing,No,No,Alcohol,Complainant,Male,Hispanic,18-25,2022,Taser
+42,Use of force,2022-03-24T04:00:00,2022-03-24T04:00:00,IA2022-0179,Completed,Exonerated,Yes,Non-Compliance,No,No,Alcohol,Complainant,Male,Black,36-45,2022,Physical Force
+43,Use of force,2022-03-24T04:00:00,2022-03-24T04:00:00,IA2022-0179,Completed,Exonerated,Yes,Non-Compliance,No,No,Alcohol,Complainant,Male,Black,36-45,2022,Physical Force
+44,Use of force,2022-03-28T04:00:00,2022-03-28T04:00:00,IA2022-0223,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,White,36-45,2022,Physical Force
+45,Use of force,2022-03-25T04:00:00,2022-03-25T04:00:00,IA2022-0222,Completed,Exonerated,Yes,Other (Explain in Narrative),No,No,Unknown,Complainant,Male,White,26-35,2022,Taser
+46,Use of force,2022-03-25T04:00:00,2022-03-25T04:00:00,IA2022-0222,Completed,Exonerated,Yes,Other (Explain in Narrative),No,No,Unknown,Complainant,Male,White,26-35,2022,Physical Force
+47,Use of force,2022-04-08T04:00:00,2022-04-08T04:00:00,IA2022-0192,Completed,Exonerated,Yes,Threats to Another,Yes,No,Alcohol,Complainant,Male,Black,46-55,2022,Taser
+48,Use of force,2022-04-07T04:00:00,2022-04-07T04:00:00,IA2022-0191,Completed,Exonerated,Yes,Threats to Another,Yes,Yes,Unknown,Complainant,Male,Black,46-55,2022,Physical Force
+49,Use of force,2022-04-07T04:00:00,2022-04-07T04:00:00,IA2022-0191,Completed,Exonerated,Yes,Threats to Another,Yes,Yes,Unknown,Complainant,Male,Black,46-55,2022,Physical Force
+50,Use of force,2022-04-18T04:00:00,2022-04-18T04:00:00,IA2022-0206,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,18-25,2022,Taser
+51,Use of force,2022-04-10T04:00:00,2022-04-10T04:00:00,IA2022-0217,Completed,Exonerated,Yes,Combative,Yes,No,Unknown,Complainant,Male,Black,>55,2022,Taser
+52,Use of force,2022-04-10T04:00:00,2022-04-10T04:00:00,IA2022-0217,Completed,Exonerated,Yes,Combative,Yes,No,Unknown,Complainant,Male,Black,>55,2022,Taser
+53,Use of force,2022-04-23T04:00:00,2022-04-23T04:00:00,IA2022-0249,Completed,Exonerated,Yes,Combative,Yes,No,None detected,Complainant,Female,Black,26-35,2022,Physical Force
+54,Use of force,2022-04-23T04:00:00,2022-04-23T04:00:00,IA2022-0249,Completed,Exonerated,Yes,Combative,Yes,No,None detected,Complainant,Female,Black,26-35,2022,Physical Force
+55,Use of force,2022-04-23T04:00:00,2022-04-23T04:00:00,IA2022-0249,Completed,Exonerated,Yes,Combative,Yes,No,None detected,Complainant,Female,Black,26-35,2022,Physical Force
+56,Use of force,2022-04-19T04:00:00,2022-04-19T04:00:00,IA2022-0180,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,White,36-45,2022,Canine
+57,Use of force,2022-04-17T04:00:00,2022-04-17T04:00:00,IA2022-0236,Completed,Exonerated,No,Combative,Yes,No,Mentally unstable,Complainant,Male,White,46-55,2022,Taser
+58,Use of force,2022-04-17T04:00:00,2022-04-17T04:00:00,IA2022-0305,Completed,Partially Sustained,No,Combative,Yes,No,Alcohol,Complainant,Male,Black,36-45,2022,Taser
+59,Use of force,2022-04-17T04:00:00,2022-04-17T04:00:00,IA2022-0305,Completed,Partially Sustained,No,Combative,Yes,No,Alcohol,Complainant,Male,Black,36-45,2022,Taser
+60,Use of force,2022-04-16T04:00:00,2022-04-16T04:00:00,IA2022-0232,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,18-25,2022,Taser
+61,Use of force,2022-04-09T04:00:00,2022-04-09T04:00:00,IA2022-0253,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Alcohol,Complainant,Male,Black,26-35,2022,Physical Force
+62,Use of force,2022-04-09T04:00:00,2022-04-09T04:00:00,IA2022-0253,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Alcohol,Complainant,Male,Black,26-35,2022,Physical Force
+63,Use of force,2022-04-23T04:00:00,2022-04-23T04:00:00,IA2022-0237,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Mentally unstable,Complainant,Male,White,26-35,2022,Physical Force
+64,Use of force,2022-04-23T04:00:00,2022-04-23T04:00:00,IA2022-0237,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Mentally unstable,Complainant,Male,White,26-35,2022,Physical Force
+65,Use of force,2022-05-07T04:00:00,2022-05-07T04:00:00,IA2022-0267,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,White,0-17,2022,Taser
+66,Use of force,2022-05-07T04:00:00,2022-05-07T04:00:00,IA2022-0267,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,White,0-17,2022,Taser
+67,Use of force,2022-04-26T04:00:00,2022-04-26T04:00:00,IA2022-0250,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,26-35,2022,Taser
+68,Use of force,2022-05-03T04:00:00,2022-05-03T04:00:00,IA2022-0322,Completed,Exonerated,No,Combative,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Physical Force
+69,Use of force,2022-05-03T04:00:00,2022-05-03T04:00:00,IA2022-0322,Completed,Exonerated,No,Combative,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Physical Force
+70,Use of force,2022-05-03T04:00:00,2022-05-03T04:00:00,IA2022-0322,Completed,Exonerated,No,Combative,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Physical Force
+71,Use of force,2022-05-03T04:00:00,2022-05-03T04:00:00,IA2022-0322,Completed,Exonerated,No,Combative,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Taser
+72,Use of force,2022-05-03T04:00:00,2022-05-03T04:00:00,IA2022-0322,Completed,Exonerated,No,Combative,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Physical Force
+73,Use of force,2022-05-13T04:00:00,2022-05-13T04:00:00,IA2022-0324,Completed,Exonerated,No,Self-Harming Behavior,Yes,No,Mentally unstable,Complainant,Female,White,46-55,2022,Taser
+74,Use of force,2022-05-10T04:00:00,2022-05-10T04:00:00,IA2022-0252,Completed,Exonerated,Yes,Fleeing,Yes,Yes,,Complainant,Male,Black,26-35,2022,Physical Force
+75,Use of force,2022-05-10T04:00:00,2022-05-10T04:00:00,IA2022-0252,Completed,Exonerated,Yes,Fleeing,Yes,Yes,,Complainant,Male,Black,26-35,2022,Other
+76,Use of force,2022-05-24T04:00:00,2022-05-24T04:00:00,IA2022-0327,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,18-25,2022,Taser
+77,Use of force,2022-03-01T05:00:00,2022-03-01T05:00:00,IA2022-0212,Completed,Exonerated,Yes,Combative,No,No,,Complainant,Male,Black,36-45,2022,Physical Force
+78,Use of force,2022-03-01T05:00:00,2022-03-01T05:00:00,IA2022-0213,Completed,Exonerated,No,Combative,No,No,,Complainant,Male,Black,36-45,2022,Physical Force
+79,Use of force,2022-05-22T04:00:00,2022-05-22T04:00:00,IA2022-0325,Completed,Partially Sustained,Yes,Fleeing,Yes,No,Alcohol,Complainant,Male,White,>55,2022,Taser
+80,Use of force,2022-05-24T04:00:00,2022-05-24T04:00:00,IA2022-0346,Completed,Exonerated,No,Fleeing,Yes,No,Unknown,Complainant,Male,Black,0-17,2022,Canine
+81,Use of force,2022-05-27T04:00:00,2022-05-27T04:00:00,IA2022-0463,Completed,Exonerated,Yes,Fleeing,Yes,No,Drugs,Complainant,Male,White,36-45,2022,Taser
+82,Use of force,2022-06-01T04:00:00,2022-06-01T04:00:00,IA2022-0367,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,18-25,2022,Physical Force
+83,Use of force,2022-05-20T04:00:00,2022-05-20T04:00:00,IA2022-0356,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Alcohol and unknown drugs,Complainant,Male,White,46-55,2022,Canine
+84,Use of force,2022-05-23T04:00:00,2022-05-23T04:00:00,IA2022-0326,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Mentally unstable,Complainant,Male,White,46-55,2022,Physical Force
+85,Use of force,2022-05-23T04:00:00,2022-05-23T04:00:00,IA2022-0326,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Mentally unstable,Complainant,Male,White,46-55,2022,Physical Force
+86,Use of force,2022-05-23T04:00:00,2022-05-23T04:00:00,IA2022-0326,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Mentally unstable,Complainant,Male,White,46-55,2022,Taser
+87,Use of force,2022-05-23T04:00:00,2022-05-23T04:00:00,IA2022-0326,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Mentally unstable,Complainant,Male,White,46-55,2022,Taser
+88,Use of force,2022-06-02T04:00:00,2022-06-02T04:00:00,IA2022-0328,Completed,Exonerated,No,Fleeing,Yes,No,None detected,Complainant,Male,White,18-25,2022,Taser
+89,Use of force,2022-06-02T04:00:00,2022-06-02T04:00:00,IA2022-0328,Completed,Exonerated,No,Fleeing,Yes,No,None detected,Complainant,Male,White,18-25,2022,Taser
+90,Use of force,2022-06-02T04:00:00,2022-06-02T04:00:00,IA2022-0328,Completed,Exonerated,No,Fleeing,Yes,No,None detected,Complainant,Male,White,18-25,2022,Physical Force
+91,Use of force,2022-06-11T04:00:00,2022-06-11T04:00:00,IA2022-0342,Completed,Exonerated,No,Fleeing,No,No,Unknown,Complainant,Male,Black,26-35,2022,Taser
+92,Use of force,2022-05-25T04:00:00,2022-05-25T04:00:00,IA2022-0274,Completed,Exonerated,Yes,Non-Compliance,Yes,No,None detected,Complainant,Male,Black,26-35,2022,Physical Force
+93,Use of force,2022-05-25T04:00:00,2022-05-25T04:00:00,IA2022-0274,Completed,Exonerated,Yes,Non-Compliance,Yes,No,None detected,Complainant,Male,Black,26-35,2022,Physical Force
+94,Use of force,2022-06-12T04:00:00,2022-06-13T04:00:00,IA2022-0363,Completed,Exonerated,Yes,Combative,Yes,No,Drugs,Complainant,Male,White,26-35,2022,Taser
+95,Use of force,2022-06-12T04:00:00,2022-06-13T04:00:00,IA2022-0363,Completed,Exonerated,Yes,Combative,Yes,No,Drugs,Complainant,Male,White,26-35,2022,Taser
+96,Use of force,2022-06-12T04:00:00,2022-06-13T04:00:00,IA2022-0363,Completed,Exonerated,Yes,Combative,Yes,No,Drugs,Complainant,Male,White,26-35,2022,Impact Weapon
+97,Use of force,2022-05-29T04:00:00,2022-05-29T04:00:00,IA2022-0262,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,White,46-55,2022,Taser
+98,Use of force,2022-06-05T04:00:00,2022-06-05T04:00:00,IA2022-0330,Completed,Exonerated,Yes,Combative,Yes,No,Unknown Drugs,Complainant,Male,White,36-45,2022,Taser
+99,Use of force,2022-06-05T04:00:00,2022-06-05T04:00:00,IA2022-0330,Completed,Exonerated,Yes,Combative,Yes,No,Unknown Drugs,Complainant,Male,White,36-45,2022,Taser
+100,Use of force,2022-05-31T04:00:00,2022-05-31T04:00:00,IA2022-0364,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,26-35,2022,Taser
+101,Use of force,2022-06-04T04:00:00,2022-06-04T04:00:00,IA2022-0329,Completed,Partially Sustained,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,18-25,2022,Taser
+102,Use of force,2022-06-11T04:00:00,2022-06-11T04:00:00,IA2022-0331,Completed,Exonerated,No,Non-Compliance,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Taser
+103,Use of force,2022-06-08T04:00:00,2022-06-08T04:00:00,IA2022-0384,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Alcohol,Complainant,Male,Black,36-45,2022,Canine
+104,Use of force,2022-06-16T04:00:00,2022-06-16T04:00:00,IA2022-0318,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Unknown,Complainant,Male,White,26-35,2022,Physical Force
+105,Use of force,2022-06-16T04:00:00,2022-06-16T04:00:00,IA2022-0318,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Unknown,Complainant,Male,White,26-35,2022,Physical Force
+106,Use of force,2022-06-17T04:00:00,2022-06-17T04:00:00,IA2022-0360,Completed,Partially Sustained,Yes,Non-Compliance,Yes,No,Drugs,Complainant,Female,White,>55,2022,Physical Force
+107,Use of force,2022-06-15T04:00:00,2022-06-15T04:00:00,IA2022-0361,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,18-25,2022,Taser
+108,Use of force,2022-06-15T04:00:00,2022-06-15T04:00:00,IA2022-0361,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,18-25,2022,Taser
+109,Use of force,2022-06-21T04:00:00,2022-06-21T04:00:00,IA2022-0334,Completed,Exonerated,Yes,Non-Compliance,Yes,No,None detected,Complainant,Male,White,26-35,2022,Taser
+110,Use of force,2022-06-30T04:00:00,2022-06-30T04:00:00,IA2022-0350,Completed,Exonerated,Yes,Combative,Yes,Yes,Mentally unstable,Complainant,Male,Black,26-35,2022,Physical Force
+111,Use of force,2022-07-02T04:00:00,2022-07-02T04:00:00,IA2022-0469,Completed,Exonerated,Yes,Combative,Yes,No,,Complainant,Male,White,18-25,2022,Physical Force
+112,Use of force,2022-07-03T04:00:00,2022-07-04T04:00:00,IA2022-0487,Completed,Exonerated,No,Combative,Yes,No,None detected,Complainant,Male,Black,0-17,2022,Physical Force
+113,Use of force,2022-07-03T04:00:00,2022-07-04T04:00:00,IA2022-0487,Completed,Exonerated,No,Combative,Yes,No,None detected,Complainant,Male,Black,0-17,2022,Physical Force
+114,Use of force,2022-06-27T04:00:00,2022-06-27T04:00:00,IA2022-0401,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Mentally unstable,Complainant,Male,Black,>55,2022,Taser
+115,Use of force,2022-06-22T04:00:00,2022-06-22T04:00:00,IA2022-0320,Completed,Exonerated,No,Fleeing,Yes,No,None detected,Complainant,Male,Black,0-17,2022,Physical Force
+116,Use of force,2022-06-22T04:00:00,2022-06-22T04:00:00,IA2022-0320,Completed,Exonerated,No,Fleeing,Yes,No,None detected,Complainant,Male,Black,0-17,2022,Physical Force
+117,Use of force,2022-06-22T04:00:00,2022-06-22T04:00:00,IA2022-0320,Completed,Exonerated,No,Fleeing,Yes,No,None detected,Complainant,Male,Black,0-17,2022,Taser
+118,Use of force,2022-06-29T04:00:00,2022-06-29T04:00:00,IA2022-0321,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Female,White,0-17,2022,Taser
+119,Use of force,2022-07-09T04:00:00,2022-07-09T04:00:00,IA2022-0382,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,0-17,2022,Taser
+120,Use of force,2022-07-10T04:00:00,2022-07-10T04:00:00,IA2022-0352,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Alcohol,Complainant,Female,Black,18-25,2022,Physical Force
+121,Use of force,2022-07-10T04:00:00,2022-07-10T04:00:00,IA2022-0352,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Alcohol,Complainant,Female,Black,18-25,2022,Taser
+122,Use of force,2022-07-16T04:00:00,2022-07-16T04:00:00,IA2022-0378,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Female,Black,36-45,2022,Taser
+123,Use of force,2022-06-30T04:00:00,2022-06-30T04:00:00,IA2022-0351,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,White,36-45,2022,Taser
+124,Use of force,2022-07-12T04:00:00,2022-07-12T04:00:00,IA2022-0531,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown Drugs,Complainant,Male,Black,36-45,2022,Taser
+125,Use of force,2022-07-12T04:00:00,2022-07-12T04:00:00,IA2022-0531,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown Drugs,Complainant,Male,Black,36-45,2022,Taser
+126,Use of force,2022-07-19T04:00:00,2022-07-19T04:00:00,IA2022-0404,Completed,Exonerated,Yes,Combative,No,No,Unknown,Complainant,Male,White,26-35,2022,Physical Force
+127,Use of force,2022-07-17T04:00:00,2022-07-17T04:00:00,IA2022-0379,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,0-17,2022,Taser
+128,Use of force,2022-07-26T04:00:00,2022-07-26T04:00:00,IA2022-0406,Completed,Exonerated,No,Non-Compliance,Yes,No,Unknown,Complainant,Male,Black,18-25,2022,Physical Force
+129,Use of force,2022-07-26T04:00:00,2022-07-26T04:00:00,IA2022-0406,Completed,Exonerated,No,Non-Compliance,Yes,No,Unknown,Complainant,Male,Black,18-25,2022,Physical Force
+130,Use of force,2022-06-23T04:00:00,2022-06-23T04:00:00,IA2022-0550,Completed,Exonerated,Yes,Combative,Yes,No,None detected,Complainant,Female,Black,18-25,2022,Taser
+131,Use of force,2022-07-22T04:00:00,2022-07-22T04:00:00,IA2022-0441,Completed,Exonerated,Yes,Fleeing,Yes,Yes,None detected,Complainant,Male,Black,26-35,2022,Physical Force
+132,Use of force,2022-07-22T04:00:00,2022-07-22T04:00:00,IA2022-0441,Completed,Exonerated,Yes,Fleeing,Yes,Yes,None detected,Complainant,Male,Black,26-35,2022,Physical Force
+133,Use of force,2022-07-22T04:00:00,2022-07-22T04:00:00,IA2022-0419,Completed,Exonerated,No,Fleeing,Yes,No,Unknown,Complainant,Male,Black,18-25,2022,Taser
+134,Use of force,2022-07-21T04:00:00,2022-07-21T04:00:00,IA2022-0435,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Unknown,Complainant,Male,White,26-35,2022,Taser
+135,Use of force,2022-07-29T04:00:00,2022-07-29T04:00:00,IA2022-0471,Completed,Exonerated,No,Combative,Yes,No,,Complainant,Female,White,0-17,2022,Other
+136,Use of force,2022-08-05T04:00:00,2022-08-05T04:00:00,IA2022-0497,Completed,Exonerated,Yes,Non-Compliance,Yes,No,,Complainant,Male,Black,36-45,2022,Taser
+137,Use of force,2022-08-12T04:00:00,2022-08-12T04:00:00,IA2022-0500,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Other
+138,Use of force,2022-08-12T04:00:00,2022-08-12T04:00:00,IA2022-0500,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Taser
+139,Use of force,2022-08-12T04:00:00,2022-08-12T04:00:00,IA2022-0500,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Physical Force
+140,Use of force,2022-08-12T04:00:00,2022-08-12T04:00:00,IA2022-0500,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Physical Force
+141,Use of force,2022-08-03T04:00:00,2022-08-03T04:00:00,IA2022-0436,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Drugs,Complainant,Male,White,26-35,2022,Taser
+142,Use of force,2022-08-08T04:00:00,2022-08-08T04:00:00,IA2022-0498,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,White,18-25,2022,Taser
+143,Use of force,2022-08-17T04:00:00,2022-08-17T04:00:00,IA2022-0449,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,White,18-25,2022,Taser
+144,Use of force,2022-08-17T04:00:00,2022-08-17T04:00:00,IA2022-0449,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,White,18-25,2022,Taser
+145,Use of force,2022-09-05T04:00:00,2022-09-05T04:00:00,IA2022-0501,Completed,Exonerated,Yes,Combative,Yes,Yes,Unknown,Complainant,Male,Black,26-35,2022,Physical Force
+146,Use of force,2022-09-05T04:00:00,2022-09-05T04:00:00,IA2022-0501,Completed,Exonerated,Yes,Combative,Yes,Yes,Unknown,Complainant,Male,Black,26-35,2022,Physical Force
+147,Use of force,2022-09-05T04:00:00,2022-09-05T04:00:00,IA2022-0501,Completed,Exonerated,Yes,Combative,Yes,Yes,Unknown,Complainant,Male,Black,26-35,2022,Physical Force
+148,Use of force,2022-09-05T04:00:00,2022-09-05T04:00:00,IA2022-0501,Completed,Exonerated,Yes,Combative,Yes,Yes,Unknown,Complainant,Male,Black,26-35,2022,Physical Force
+149,Use of force,2022-08-22T04:00:00,2022-08-22T04:00:00,IA2022-0538,Completed,Exonerated,Yes,Combative,Yes,No,Alcohol,Complainant,Male,Black,26-35,2022,Physical Force
+150,Use of force,2022-08-22T04:00:00,2022-08-22T04:00:00,IA2022-0538,Completed,Exonerated,Yes,Combative,Yes,No,Alcohol,Complainant,Male,Black,26-35,2022,Physical Force
+151,Use of force,2022-08-22T04:00:00,2022-08-22T04:00:00,IA2022-0538,Completed,Exonerated,Yes,Combative,Yes,No,Alcohol,Complainant,Male,Black,26-35,2022,Taser
+152,Use of force,2022-08-28T04:00:00,2022-08-28T04:00:00,IA2022-0642,Completed,Exonerated,Yes,Combative,Yes,No,Drugs,Complainant,Male,White,36-45,2022,Physical Force
+153,Use of force,2022-08-28T04:00:00,2022-08-28T04:00:00,IA2022-0642,Completed,Exonerated,Yes,Combative,Yes,No,Drugs,Complainant,Male,White,36-45,2022,Taser
+154,Use of force,2022-08-28T04:00:00,2022-08-28T04:00:00,IA2022-0642,Completed,Exonerated,Yes,Combative,Yes,No,Drugs,Complainant,Male,White,36-45,2022,Physical Force
+155,Use of force,2022-08-28T04:00:00,2022-08-28T04:00:00,IA2022-0642,Completed,Exonerated,Yes,Combative,Yes,No,Drugs,Complainant,Male,White,36-45,2022,Physical Force
+156,Use of force,2022-09-18T04:00:00,2022-09-18T04:00:00,IA2022-0560,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,26-35,2022,Taser
+157,Use of force,2022-09-14T04:00:00,2022-09-14T04:00:00,IA2022-0525,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown Drugs,Complainant,Male,Black,18-25,2022,Taser
+158,Use of force,2022-09-14T04:00:00,2022-09-14T04:00:00,IA2022-0526,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,0-17,2022,Taser
+159,Use of force,2022-08-17T04:00:00,2022-09-26T04:00:00,IA2022-0485,Completed,Partially Sustained,Yes,Self-Harming Behavior,Yes,No,Drugs,Complainant,Male,Black,46-55,2022,Choked
+160,Use of force,2022-08-17T04:00:00,2022-09-26T04:00:00,IA2022-0485,Completed,Partially Sustained,Yes,Self-Harming Behavior,Yes,No,Drugs,Complainant,Male,Black,46-55,2022,Physical Force
+161,Use of force,2022-08-17T04:00:00,2022-09-26T04:00:00,IA2022-0485,Completed,Partially Sustained,Yes,Self-Harming Behavior,Yes,No,Drugs,Complainant,Male,Black,46-55,2022,Pepper Spray
+162,Use of force,2022-08-17T04:00:00,2022-09-26T04:00:00,IA2022-0485,Completed,Partially Sustained,Yes,Self-Harming Behavior,Yes,No,Drugs,Complainant,Male,Black,46-55,2022,
+163,Use of force,2022-09-12T04:00:00,2022-09-12T04:00:00,IA2022-0524,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,0-17,2022,Physical Force
+164,Use of force,2022-09-17T04:00:00,2022-09-17T04:00:00,IA2022-0527,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,26-35,2022,Taser
+165,Use of force,2022-09-19T04:00:00,2022-09-19T04:00:00,IA2022-0570,Completed,Partially Sustained,Yes,Weapon,Yes,No,Drugs,Complainant,Female,Black,36-45,2022,Taser
+166,Use of force,2022-09-19T04:00:00,2022-09-19T04:00:00,IA2022-0570,Completed,Partially Sustained,Yes,Weapon,Yes,No,Drugs,Complainant,Female,Black,36-45,2022,Taser
+167,Use of force,2022-09-19T04:00:00,2022-09-19T04:00:00,IA2022-0570,Completed,Partially Sustained,Yes,Weapon,Yes,No,Drugs,Complainant,Female,Black,36-45,2022,Taser
+168,Use of force,2022-09-19T04:00:00,2022-09-19T04:00:00,IA2022-0570,Completed,Partially Sustained,Yes,Weapon,Yes,No,Drugs,Complainant,Female,Black,36-45,2022,Taser
+169,Use of force,2022-09-19T04:00:00,2022-09-19T04:00:00,IA2022-0570,Completed,Partially Sustained,Yes,Weapon,Yes,No,Drugs,Complainant,Female,Black,36-45,2022,Physical Force
+170,Use of force,2022-10-02T04:00:00,2022-10-02T04:00:00,IA2022-0725,Completed,Exonerated,Yes,Combative,No,Yes,Mentally unstable,Complainant,Female,Black,26-35,2022,Physical Force
+171,Use of force,2022-10-02T04:00:00,2022-10-02T04:00:00,IA2022-0725,Completed,Exonerated,Yes,Combative,No,Yes,Mentally unstable,Complainant,Female,Black,26-35,2022,Physical Force
+172,Use of force,2022-10-02T04:00:00,2022-10-02T04:00:00,IA2022-0725,Completed,Exonerated,Yes,Combative,No,Yes,Mentally unstable,Complainant,Female,Black,26-35,2022,
+173,Use of force,2022-10-02T04:00:00,2022-10-02T04:00:00,IA2022-0725,Completed,Exonerated,Yes,Combative,No,Yes,Mentally unstable,Complainant,Female,Black,26-35,2022,Physical Force
+174,Use of force,2022-09-20T04:00:00,2022-09-20T04:00:00,IA2022-0576,Completed,Exonerated,Yes,Fleeing,Yes,No,Mentally unstable,Complainant,Female,Black,36-45,2022,Physical Force
+175,Use of force,2022-09-24T04:00:00,2022-09-24T04:00:00,IA2022-0564,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,18-25,2022,Taser
+176,Use of force,2022-10-03T04:00:00,2022-10-03T04:00:00,IA2022-0545,Completed,Exonerated,No,Combative,No,No,Drugs,Complainant,Male,White,46-55,2022,Taser
+177,Use of force,2022-09-29T04:00:00,2022-09-30T04:00:00,IA2022-0585,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,White,36-45,2022,Impact Weapon
+178,Use of force,2022-09-30T04:00:00,2022-09-30T04:00:00,IA2022-0584,Completed,Exonerated,Yes,Fleeing,No,No,Unknown,Complainant,Male,White,36-45,2022,Taser
+179,Use of force,2022-10-02T04:00:00,2022-10-02T04:00:00,IA2022-0586,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,0-17,2022,Taser
+180,Use of force,2022-10-02T04:00:00,2022-10-02T04:00:00,IA2022-0586,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,0-17,2022,Taser
+181,Use of force,2022-10-12T04:00:00,2022-10-12T04:00:00,IA2022-0544,Completed,Exonerated,Yes,Non-Compliance,Yes,No,Alcohol and unknown drugs,Complainant,Male,White,18-25,2022,Taser
+182,Use of force,2022-10-16T04:00:00,2022-10-16T04:00:00,IA2022-0588,Completed,Exonerated,Yes,Fleeing,Yes,No,Mentally unstable,Complainant,Male,Black,36-45,2022,Taser
+183,Use of force,2022-10-16T04:00:00,2022-10-16T04:00:00,IA2022-0588,Completed,Exonerated,Yes,Fleeing,Yes,No,Mentally unstable,Complainant,Male,Black,36-45,2022,Taser
+184,Use of force,,2022-09-26T04:00:00,IA2022-0724,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,Other,,Physical Force
+185,Use of force,2022-10-10T04:00:00,2022-10-10T04:00:00,IA2022-0606,Completed,Exonerated,Yes,Fleeing,Yes,Yes,Unknown,Complainant,Male,White,26-35,2022,Physical Force
+186,Use of force,2022-10-09T04:00:00,2022-10-09T04:00:00,IA2022-0726,Completed,Exonerated,Yes,Combative,Yes,No,None detected,Complainant,Male,Black,0-17,2022,Physical Force
+187,Use of force,2022-10-14T04:00:00,2022-10-14T04:00:00,IA2022-0731,Completed,Exonerated,Yes,Combative,Yes,No,Mentally unstable,Complainant,Female,White,46-55,2022,Physical Force
+188,Use of force,2022-10-15T04:00:00,2022-10-15T04:00:00,IA2022-0702,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,White,46-55,2022,Taser
+189,Use of force,2022-10-20T04:00:00,2022-10-20T04:00:00,IA2022-0608,Completed,Exonerated,Yes,Combative,Yes,No,None detected,Complainant,Male,Black,0-17,2022,Physical Force
+190,Use of force,2022-10-18T04:00:00,2022-10-18T04:00:00,IA2022-0607,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,18-25,2022,Taser
+191,Use of force,2022-10-28T04:00:00,2022-10-28T04:00:00,IA2022-0623,Completed,Exonerated,Yes,Fleeing,No,No,Unknown,Complainant,Male,Black,26-35,2022,Impact Weapon
+192,Use of force,2022-11-06T04:00:00,2022-11-06T04:00:00,IA2022-0704,Completed,Exonerated,No,Self-Harming Behavior,No,No,Alcohol,Complainant,Male,Hispanic,18-25,2022,Taser
+193,Use of force,2022-11-01T04:00:00,2022-11-01T04:00:00,IA2022-0740,Completed,Sustained,No,Combative,No,No,Mentally unstable,Complainant,Male,Black,18-25,2022,Pepper Spray
+194,Use of force,2022-10-30T04:00:00,2022-10-30T04:00:00,IA2022-0703,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Taser
+195,Use of force,2022-10-12T04:00:00,2022-10-12T04:00:00,IA2022-0729,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,46-55,2022,Taser
+196,Use of force,2022-10-12T04:00:00,2022-10-12T04:00:00,IA2022-0729,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,46-55,2022,Physical Force
+197,Use of force,2022-11-02T04:00:00,2022-11-02T04:00:00,IA2022-0741,Completed,Exonerated,Yes,Fleeing,Yes,No,Unknown,Complainant,Male,Black,26-35,2022,Taser
+198,Use of force,2022-11-11T05:00:00,2022-11-11T05:00:00,IA2022-0630,Completed,Exonerated,Yes,Combative,Yes,No,None detected,Complainant,Male,Black,18-25,2022,Physical Force
+199,Use of force,2022-11-08T05:00:00,2022-11-09T05:00:00,IA2022-0748,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Female,Black,26-35,2022,Physical Force
+200,Use of force,2022-11-03T04:00:00,2022-11-03T04:00:00,IA2022-0613,Completed,Exonerated,No,Combative,Yes,No,None detected,Complainant,Male,Black,36-45,2022,Other
+201,Use of force,2022-11-03T04:00:00,2022-11-03T04:00:00,IA2022-0613,Completed,Exonerated,No,Combative,Yes,No,None detected,Complainant,Male,Black,36-45,2022,Other
+202,Use of force,2022-11-24T05:00:00,2022-11-24T05:00:00,IA2022-0755,Completed,Exonerated,Yes,Weapon,Yes,No,None detected,Complainant,Male,Black,18-25,2022,Taser
+203,Use of force,2022-12-03T05:00:00,2022-12-03T05:00:00,IA2022-0764,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Unknown,Complainant,Male,White,18-25,2022,Physical Force
+204,Use of force,2022-12-03T05:00:00,2022-12-03T05:00:00,IA2022-0764,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Unknown,Complainant,Male,White,18-25,2022,Physical Force
+205,Use of force,2022-12-03T05:00:00,2022-12-03T05:00:00,IA2022-0764,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Unknown,Complainant,Male,White,18-25,2022,Physical Force
+206,Use of force,2022-12-03T05:00:00,2022-12-03T05:00:00,IA2022-0764,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Unknown,Complainant,Male,White,18-25,2022,Taser
+207,Use of force,2022-12-02T05:00:00,2022-12-02T05:00:00,IA2022-0762,Completed,Exonerated,Yes,Combative,Yes,Yes,Drugs,Complainant,Male,White,26-35,2022,Taser
+208,Use of force,2022-12-02T05:00:00,2022-12-02T05:00:00,IA2022-0762,Completed,Exonerated,Yes,Combative,Yes,Yes,Drugs,Complainant,Male,White,26-35,2022,Physical Force
+209,Use of force,2022-12-02T05:00:00,2022-12-02T05:00:00,IA2022-0762,Completed,Exonerated,Yes,Combative,Yes,Yes,Drugs,Complainant,Male,White,26-35,2022,Physical Force
+210,Use of force,2022-12-16T05:00:00,2022-12-16T05:00:00,IA2022-0807,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,White,36-45,2022,Taser
+211,Use of force,2022-12-13T05:00:00,2022-12-13T05:00:00,IA2022-0804,Completed,Exonerated,Yes,Fleeing,Yes,No,None detected,Complainant,Male,Black,0-17,2022,Physical Force
+212,Use of force,2022-11-27T05:00:00,2022-11-27T05:00:00,IA2022-0758,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,26-35,2022,Taser
+213,Use of force,2022-10-13T04:00:00,2022-10-13T04:00:00,IA2022-0816,Completed,Exonerated,Yes,Facilitate Medical Treatment,Yes,Yes,Mentally unstable,Complainant,Male,Black,26-35,2022,Physical Force
+214,Use of force,2022-10-13T04:00:00,2022-10-13T04:00:00,IA2022-0816,Completed,Exonerated,Yes,Facilitate Medical Treatment,Yes,Yes,Mentally unstable,Complainant,Male,Black,26-35,2022,Taser
+215,Use of force,2022-10-13T04:00:00,2022-10-13T04:00:00,IA2022-0816,Completed,Exonerated,Yes,Facilitate Medical Treatment,Yes,Yes,Mentally unstable,Complainant,Male,Black,26-35,2022,Physical Force
+216,Use of force,2022-10-13T04:00:00,2022-10-13T04:00:00,IA2022-0816,Completed,Exonerated,Yes,Facilitate Medical Treatment,Yes,Yes,Mentally unstable,Complainant,Male,Black,26-35,2022,Physical Force
+217,Use of force,2023-01-01T05:00:00,2023-01-01T05:00:00,IA2023-0001,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,26-35,2023,Taser
+218,Use of force,2022-12-27T05:00:00,2022-12-27T05:00:00,IA2022-0828,Completed,Partially Sustained,Yes,Affect Lawful Arrest,No,No,Drugs,Complainant,Male,White,26-35,2022,Physical Force
+219,Use of force,2023-01-06T05:00:00,2023-01-06T05:00:00,IA2023-0057,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,None detected,Complainant,Male,White,36-45,2023,Taser
+220,Use of force,2023-01-10T05:00:00,2023-01-10T05:00:00,IA2023-0109,Completed,Exonerated,Yes,Stop Subject Flight,No,No,None detected,Complainant,Male,Black,26-35,2023,Taser
+221,Use of force,2022-12-15T05:00:00,2022-12-16T05:00:00,IA2022-0831,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2022,DE - None 
+222,Use of force,2022-12-15T05:00:00,2022-12-16T05:00:00,IA2022-0831,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2022,Taser
+223,Use of force,2022-12-15T05:00:00,2022-12-16T05:00:00,IA2022-0831,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2022,DE - None 
+224,Use of force,2023-01-05T05:00:00,2023-01-05T05:00:00,IA2023-1273,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol,Complainant,Male,Black,18-25,2023,Taser
+225,Use of force,2023-01-19T05:00:00,2023-01-19T05:00:00,IA2023-0099,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,36-45,2023,Taser
+226,Use of force,2023-01-11T05:00:00,2023-01-11T05:00:00,IA2023-0211,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,None detected,Complainant,Male,Black,0-17,2023,Physical Force
+227,Use of force,2023-01-11T05:00:00,2023-01-11T05:00:00,IA2023-0211,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,None detected,Complainant,Male,Black,0-17,2023,Physical Force
+228,Use of force,2023-01-16T05:00:00,2023-01-16T05:00:00,IA2023-0061,Completed,Exonerated,No,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,26-35,2023,Physical Force
+229,Use of force,2023-01-16T05:00:00,2023-01-16T05:00:00,IA2023-0061,Completed,Exonerated,No,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,26-35,2023,Physical Force
+230,Use of force,2023-01-16T05:00:00,2023-01-16T05:00:00,IA2023-0061,Completed,Exonerated,No,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,26-35,2023,Physical Force
+231,Use of force,2023-01-16T05:00:00,2023-01-16T05:00:00,IA2023-0061,Completed,Exonerated,No,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,26-35,2023,Physical Force
+232,Use of force,2023-01-21T05:00:00,2023-01-21T05:00:00,IA2023-0077,Completed,Exonerated,Yes,Stop Subject Flight,No,No,Unknown,Complainant,Male,Black,36-45,2023,Taser
+233,Use of force,2023-01-21T05:00:00,2023-01-21T05:00:00,IA2023-0077,Completed,Exonerated,Yes,Stop Subject Flight,No,No,Unknown,Complainant,Male,Black,36-45,2023,Taser
+234,Use of force,2023-02-02T05:00:00,2023-02-02T05:00:00,IA2023-0167,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,Other,2023,Taser
+235,Use of force,2023-01-26T05:00:00,2023-01-26T05:00:00,IA2023-0078,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,26-35,2023,Physical Force
+236,Use of force,2023-02-02T05:00:00,2023-02-02T05:00:00,IA2023-0168,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown Drugs,Complainant,Male,White,26-35,2023,Physical Force
+237,Use of force,2023-02-02T05:00:00,2023-02-02T05:00:00,IA2023-0168,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown Drugs,Complainant,Male,White,26-35,2023,Physical Force
+238,Use of force,2023-01-26T05:00:00,2023-01-26T05:00:00,IA2023-0082,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Black,26-35,2023,Taser
+239,Use of force,2023-01-28T05:00:00,2023-01-28T05:00:00,IA2023-0183,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,36-45,2023,Chemical Munitions
+240,Use of force,2023-02-10T05:00:00,2023-02-10T05:00:00,IA2023-0204,Completed,Partially Sustained,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,White,0-17,2023,DE - Verbal 
+241,Use of force,2023-02-10T05:00:00,2023-02-10T05:00:00,IA2023-0204,Completed,Partially Sustained,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,White,0-17,2023,Physical Force
+242,Use of force,2023-02-10T05:00:00,2023-02-10T05:00:00,IA2023-0204,Completed,Partially Sustained,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,White,0-17,2023,Physical Force
+243,Use of force,2023-02-09T05:00:00,2023-02-09T05:00:00,IA2023-0084,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Male,Black,26-35,2023,Taser
+244,Use of force,2023-02-09T05:00:00,2023-02-09T05:00:00,IA2023-0084,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Male,Black,26-35,2023,Physical Force
+245,Use of force,2023-01-26T05:00:00,2023-01-26T05:00:00,IA2023-0366,Completed,Exonerated,No,Maintenance of Order,Yes,No,Unknown,Complainant,No Sex Listed,No Race Listed,Other,2023,Pepper Spray
+246,Use of force,2023-01-26T05:00:00,2023-01-26T05:00:00,IA2023-0366,Completed,Exonerated,No,Maintenance of Order,Yes,No,Unknown,Complainant,No Sex Listed,No Race Listed,Other,2023,DE - None 
+247,Use of force,2023-02-13T05:00:00,2023-02-13T05:00:00,IA2023-0208,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,26-35,2023,Other Less Lethal Munit
+248,Use of force,2023-02-13T05:00:00,2023-02-13T05:00:00,IA2023-0208,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,26-35,2023,DE - Time 
+249,Use of force,2023-02-21T05:00:00,2023-02-21T05:00:00,IA2023-0228,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol and unknown drugs,Complainant,Male,Black,36-45,2023,DE - Verbal 
+250,Use of force,2023-02-21T05:00:00,2023-02-21T05:00:00,IA2023-0228,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol and unknown drugs,Complainant,Male,Black,36-45,2023,Physical Force
+251,Use of force,2023-02-21T05:00:00,2023-02-21T05:00:00,IA2023-0228,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol and unknown drugs,Complainant,Male,Black,36-45,2023,DE - Verbal 
+252,Use of force,2023-02-21T05:00:00,2023-02-21T05:00:00,IA2023-0228,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol and unknown drugs,Complainant,Male,Black,36-45,2023,Physical Force
+253,Use of force,2023-03-07T05:00:00,2023-03-08T05:00:00,IA2023-0337,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Mentally unstable,Complainant,Male,Black,26-35,2023,DE - Verbal 
+254,Use of force,2023-03-07T05:00:00,2023-03-08T05:00:00,IA2023-0337,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Mentally unstable,Complainant,Male,Black,26-35,2023,Taser
+255,Use of force,2023-03-12T05:00:00,2023-03-12T05:00:00,IA2023-0338,Completed,Exonerated,Yes,Defense of Another,Yes,No,Alcohol,Complainant,Male,White,18-25,2023,Taser
+256,Use of force,2023-02-28T05:00:00,2023-02-28T05:00:00,IA2023-0231,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2023,Physical Force
+257,Use of force,2023-02-28T05:00:00,2023-02-28T05:00:00,IA2023-0231,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2023,Physical Force
+258,Use of force,2023-02-28T05:00:00,2023-02-28T05:00:00,IA2023-0231,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2023,Physical Force
+259,Use of force,2023-02-28T05:00:00,2023-02-28T05:00:00,IA2023-0231,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2023,DE - Verbal 
+260,Use of force,2023-02-28T05:00:00,2023-02-28T05:00:00,IA2023-0231,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2023,DE - None 
+261,Use of force,2023-02-28T05:00:00,2023-02-28T05:00:00,IA2023-0231,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2023,DE - Verbal 
+262,Use of force,2023-02-26T05:00:00,2023-02-26T05:00:00,IA2023-0226,Completed,Exonerated,No,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,Black,Other,2023,Taser
+263,Use of force,2023-02-27T05:00:00,2023-02-27T05:00:00,IA2023-0227,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol and unknown drugs,Complainant,Male,No Race Listed,18-25,2023,DE - None 
+264,Use of force,2023-02-27T05:00:00,2023-02-27T05:00:00,IA2023-0227,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol and unknown drugs,Complainant,Male,No Race Listed,18-25,2023,Taser
+265,Use of force,2023-03-09T05:00:00,2023-03-09T05:00:00,IA2023-0286,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,18-25,2023,Physical Force
+266,Use of force,2023-03-09T05:00:00,2023-03-09T05:00:00,IA2023-0286,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,18-25,2023,DE - Verbal 
+267,Use of force,2023-03-11T05:00:00,2023-03-11T05:00:00,IA2023-0352,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,26-35,2023,Taser
+268,Use of force,2023-03-11T05:00:00,2023-03-11T05:00:00,IA2023-0352,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,26-35,2023,DE - None 
+269,Use of force,2023-03-08T05:00:00,2023-03-08T05:00:00,IA2023-0236,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,46-55,2023,Physical Force
+270,Use of force,2023-03-08T05:00:00,2023-03-08T05:00:00,IA2023-0236,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,46-55,2023,Physical Force
+271,Use of force,2023-03-08T05:00:00,2023-03-08T05:00:00,IA2023-0236,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,46-55,2023,DE - Verbal 
+272,Use of force,2023-03-15T04:00:00,2023-03-15T04:00:00,IA2023-0186,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2023,Taser
+273,Use of force,2023-03-11T05:00:00,2023-03-11T05:00:00,IA2023-0319,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,26-35,2023,Taser
+274,Use of force,2023-03-16T04:00:00,2023-03-16T04:00:00,IA2023-0477,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,26-35,2023,Taser
+275,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0179,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,Alcohol,Complainant,Male,White,18-25,2023,Other Less Lethal Munit
+276,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0180,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,Unknown,Complainant,Male,White,18-25,2023,Other Less Lethal Munit
+277,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0181,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Male,White,18-25,2023,Other Less Lethal Munit
+278,Use of force,2023-05-25T04:00:00,2023-03-25T04:00:00,IA2023-0187,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Male,White,18-25,2023,Other Less Lethal Munit
+279,Use of force,2023-03-27T04:00:00,2023-03-27T04:00:00,IA2023-0291,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Hispanic,36-45,2023,Taser
+280,Use of force,2023-03-27T04:00:00,2023-03-27T04:00:00,IA2023-0291,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Hispanic,36-45,2023,DE - Verbal 
+281,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0188,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Male,White,Other,2023,Other Less Lethal Munit
+282,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0189,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Female,White,18-25,2023,DE - Verbal 
+283,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0189,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Female,White,18-25,2023,DE - Time 
+284,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0189,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Female,White,18-25,2023,Pepper Spray
+285,Use of force,2023-03-14T04:00:00,2023-03-14T04:00:00,IA2023-0285,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,26-35,2023,Chemical Munitions
+286,Use of force,2023-03-14T04:00:00,2023-03-14T04:00:00,IA2023-0285,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,26-35,2023,Chemical Munitions
+287,Use of force,2023-03-14T04:00:00,2023-03-14T04:00:00,IA2023-0285,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,26-35,2023,Chemical Munitions
+288,Use of force,2023-03-14T04:00:00,2023-03-14T04:00:00,IA2023-0285,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,26-35,2023,Chemical Munitions
+289,Use of force,2023-03-14T04:00:00,2023-03-14T04:00:00,IA2023-0285,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,26-35,2023,Chemical Munitions
+290,Use of force,2023-03-14T04:00:00,2023-03-14T04:00:00,IA2023-0285,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,26-35,2023,Other Less Lethal Munit
+291,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0190,Completed,Exonerated,No,Maintenance of Order,No,No,Alcohol,Complainant,Male,White,Other,2023,Pepper Spray
+292,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0191,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Male,White,18-25,2023,Other Less Lethal Munit
+293,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0191,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Male,White,18-25,2023,Physical Force
+294,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0192,Completed,Exonerated,No,Maintenance of Order,No,No,Alcohol,Complainant,Male,White,Other,2023,Pepper Spray
+295,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0193,Completed,Exonerated,No,Maintenance of Order,No,No,Alcohol,Complainant,Male,White,18-25,2023,Bean Bags
+296,Use of force,2023-03-16T04:00:00,2023-03-16T04:00:00,IA2023-0290,Completed,Exonerated,Yes,Defense of Another,No,Yes,None detected,Complainant,Female,White,Other,2023,DE - Verbal 
+297,Use of force,2023-03-16T04:00:00,2023-03-16T04:00:00,IA2023-0290,Completed,Exonerated,Yes,Defense of Another,No,Yes,None detected,Complainant,Female,White,Other,2023,Physical Force
+298,Use of force,2023-03-23T04:00:00,2023-03-23T04:00:00,IA2023-0360,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,36-45,2023,Physical Force
+299,Use of force,2023-03-22T04:00:00,2023-03-22T04:00:00,IA2023-0425,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,26-35,2023,DE - Verbal 
+300,Use of force,2023-03-22T04:00:00,2023-03-22T04:00:00,IA2023-0425,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,26-35,2023,Physical Force
+301,Use of force,2023-04-02T04:00:00,2023-04-02T04:00:00,IA2023-0349,Completed,Exonerated,No,Facilitate Medical Treatment,No,No,Unknown Drugs,Complainant,Male,Black,18-25,2023,DE - Verbal 
+302,Use of force,2023-04-02T04:00:00,2023-04-02T04:00:00,IA2023-0349,Completed,Exonerated,No,Facilitate Medical Treatment,No,No,Unknown Drugs,Complainant,Male,Black,18-25,2023,Taser
+303,Use of force,2023-03-31T04:00:00,2023-03-31T04:00:00,IA2023-0309,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2023,DE - Verbal 
+304,Use of force,2023-03-31T04:00:00,2023-03-31T04:00:00,IA2023-0309,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2023,Physical Force
+305,Use of force,2023-03-31T04:00:00,2023-03-31T04:00:00,IA2023-0309,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2023,Taser
+306,Use of force,2023-03-31T04:00:00,2023-03-31T04:00:00,IA2023-0309,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2023,DE - Verbal 
+307,Use of force,2023-04-03T04:00:00,2023-04-03T04:00:00,IA2023-0354,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Mentally unstable,Complainant,Male,Black,18-25,2023,Taser
+308,Use of force,2023-04-03T04:00:00,2023-04-03T04:00:00,IA2023-0354,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Mentally unstable,Complainant,Male,Black,18-25,2023,DE - Verbal 
+309,Use of force,2023-04-12T04:00:00,2023-04-12T04:00:00,IA2023-0362,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Unknown,Complainant,Female,Black,26-35,2023,DE - Verbal 
+310,Use of force,2023-04-12T04:00:00,2023-04-12T04:00:00,IA2023-0362,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Unknown,Complainant,Female,Black,26-35,2023,Taser
+311,Use of force,2023-03-25T04:00:00,2023-03-25T04:00:00,IA2023-0311,Completed,Exonerated,No,Maintenance of Order,No,No,Alcohol,Complainant,Male,White,Other,2023,Other Less Lethal Munit
+312,Use of force,2023-03-22T04:00:00,2023-03-22T04:00:00,IA2023-0332,Completed,Partially Sustained,Yes,Affect Lawful Arrest,No,No,Drugs,Complainant,Male,White,26-35,2023,Physical Force
+313,Use of force,2023-03-22T04:00:00,2023-03-22T04:00:00,IA2023-0332,Completed,Partially Sustained,Yes,Affect Lawful Arrest,No,No,Drugs,Complainant,Male,White,26-35,2023,DE - None 
+314,Use of force,2023-03-22T04:00:00,2023-03-22T04:00:00,IA2023-0369,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,No Race Listed,46-55,2023,DE - None 
+315,Use of force,2023-03-22T04:00:00,2023-03-22T04:00:00,IA2023-0369,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,No Race Listed,46-55,2023,Physical Force
+316,Use of force,2023-03-22T04:00:00,2023-03-22T04:00:00,IA2023-0369,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,No Race Listed,46-55,2023,DE - Verbal 
+317,Use of force,2023-03-22T04:00:00,2023-03-22T04:00:00,IA2023-0369,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,No Race Listed,46-55,2023,Physical Force
+318,Use of force,2023-04-13T04:00:00,2023-04-13T04:00:00,IA2023-0428,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,White,36-45,2023,Physical Force
+319,Use of force,2023-04-13T04:00:00,2023-04-13T04:00:00,IA2023-0428,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,White,36-45,2023,DE - Verbal 
+320,Use of force,2023-04-19T04:00:00,2023-04-19T04:00:00,IA2023-0514,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2023,Taser
+321,Use of force,2023-04-13T04:00:00,2023-04-17T04:00:00,IA2023-0371,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol,Complainant,Male,Black,18-25,2023,Physical Force
+322,Use of force,2023-04-13T04:00:00,2023-04-17T04:00:00,IA2023-0371,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol,Complainant,Male,Black,18-25,2023,DE - None 
+323,Use of force,2023-04-27T04:00:00,2023-05-08T04:00:00,IA2023-0725,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2023,Physical Force
+324,Use of force,2023-04-27T04:00:00,2023-05-08T04:00:00,IA2023-0725,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2023,Taser
+325,Use of force,2023-05-06T04:00:00,2023-05-06T04:00:00,IA2023-0662,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,18-25,2023,Taser
+326,Use of force,2023-05-13T04:00:00,2023-05-14T04:00:00,IA2023-0542,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol and unknown drugs,Complainant,Male,Black,18-25,2023,Taser
+327,Use of force,2023-05-13T04:00:00,2023-05-14T04:00:00,IA2023-0542,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol and unknown drugs,Complainant,Male,Black,18-25,2023,Physical Force
+328,Use of force,2023-05-02T04:00:00,2023-05-02T04:00:00,IA2023-0440,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Female,Black,46-55,2023,Physical Force
+329,Use of force,2023-05-02T04:00:00,2023-05-02T04:00:00,IA2023-0440,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Female,Black,46-55,2023,Physical Force
+330,Use of force,2023-05-02T04:00:00,2023-05-02T04:00:00,IA2023-0440,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Female,Black,46-55,2023,Physical Force
+331,Use of force,2023-05-02T04:00:00,2023-05-02T04:00:00,IA2023-0440,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Female,Black,46-55,2023,Physical Force
+332,Use of force,2023-05-02T04:00:00,2023-05-02T04:00:00,IA2023-0440,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Female,Black,46-55,2023,Physical Force
+333,Use of force,2023-04-23T04:00:00,2023-04-23T04:00:00,IA2023-0516,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,36-45,2023,Taser
+334,Use of force,2023-04-09T04:00:00,2023-04-09T04:00:00,IA2023-0513,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,2023,Taser
+335,Use of force,2023-05-04T04:00:00,2023-05-04T04:00:00,IA2023-0457,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,2023,Taser
+336,Use of force,2023-05-14T04:00:00,2023-05-14T04:00:00,IA2023-0520,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,36-45,2023,Physical Force
+337,Use of force,2023-05-14T04:00:00,2023-05-14T04:00:00,IA2023-0520,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,36-45,2023,Physical Force
+338,Use of force,2023-05-14T04:00:00,2023-05-14T04:00:00,IA2023-0520,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,36-45,2023,Physical Force
+339,Use of force,2023-05-12T04:00:00,2023-05-12T04:00:00,IA2023-0449,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown Drugs,Complainant,Male,White,36-45,2023,Taser
+340,Use of force,2023-05-18T04:00:00,2023-05-18T04:00:00,IA2023-0546,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2023,Taser
+341,Use of force,2023-05-17T04:00:00,2023-05-17T04:00:00,IA2023-0521,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol and unknown drugs,Complainant,Male,White,26-35,2023,Physical Force
+342,Use of force,2023-05-17T04:00:00,2023-05-17T04:00:00,IA2023-0521,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol and unknown drugs,Complainant,Male,White,26-35,2023,Physical Force
+343,Use of force,2023-05-17T04:00:00,2023-05-17T04:00:00,IA2023-0521,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol and unknown drugs,Complainant,Male,White,26-35,2023,Taser
+344,Use of force,2023-05-17T04:00:00,2023-05-17T04:00:00,IA2023-0521,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol and unknown drugs,Complainant,Male,White,26-35,2023,Physical Force
+345,Firearm discharge,2023-05-24T04:00:00,2023-05-24T04:00:00,IA2023-0423,Completed,Within Policy,Yes,,No,No,,Complainant,Male,White,26-35,2023,Firearm
+346,Firearm discharge,2023-05-24T04:00:00,2023-05-24T04:00:00,IA2023-0423,Completed,Within Policy,Yes,,No,No,,Complainant,Male,White,26-35,2023,Firearm
+347,Use of force,2023-05-18T04:00:00,2023-05-18T04:00:00,IA2023-0596,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Female,Black,36-45,2023,Physical Force
+348,Use of force,2023-05-18T04:00:00,2023-05-18T04:00:00,IA2023-0596,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Female,Black,36-45,2023,Physical Force
+349,Use of force,2023-05-11T04:00:00,2023-05-11T04:00:00,IA2023-0795,Completed,Partially Sustained,No,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2023,Physical Force
+350,Use of force,2023-05-11T04:00:00,2023-05-11T04:00:00,IA2023-0795,Completed,Partially Sustained,No,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2023,Physical Force
+351,Use of force,2023-05-23T04:00:00,2023-05-23T04:00:00,IA2023-0727,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,26-35,2023,Physical Force
+352,Use of force,2023-05-23T04:00:00,2023-05-23T04:00:00,IA2023-0727,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,26-35,2023,Physical Force
+353,Use of force,2023-05-23T04:00:00,2023-05-23T04:00:00,IA2023-0727,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,26-35,2023,Taser
+354,Use of force,,2023-06-01T04:00:00,IA2023-0652,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,36-45,,Taser
+355,Use of force,2023-05-31T04:00:00,2023-05-31T04:00:00,IA2023-0728,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,,Complainant,Male,Black,18-25,2023,Taser
+356,Use of force,2023-06-08T04:00:00,2023-06-08T04:00:00,IA2023-0498,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2023,Taser
+357,Use of force,2023-06-09T04:00:00,2023-06-09T04:00:00,IA2023-0658,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2023,Taser
+358,Use of force,2023-06-09T04:00:00,2023-06-09T04:00:00,IA2023-0724,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,36-45,2023,Taser
+359,Use of force,2023-06-10T04:00:00,2023-06-10T04:00:00,IA2023-0730,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,18-25,2023,Taser
+360,Use of force,2023-06-23T04:00:00,2023-06-23T04:00:00,IA2023-0556,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2023,Physical Force
+361,Use of force,2023-06-23T04:00:00,2023-06-23T04:00:00,IA2023-0556,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2023,Taser
+362,Use of force,2023-06-21T04:00:00,2023-06-21T04:00:00,IA2023-0657,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Unknown,Complainant,Female,Black,26-35,2023,Taser
+363,Use of force,2023-06-18T04:00:00,2023-06-18T04:00:00,IA2023-0779,Completed,Exonerated,Yes,Defense of Another,Yes,No,None detected,Complainant,Male,Black,26-35,2023,Taser
+364,Use of force,2023-06-27T04:00:00,2023-06-27T04:00:00,IA2023-0719,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2023,Taser
+365,Use of force,2023-06-02T04:00:00,2023-06-02T04:00:00,IA2023-0729,Completed,Within Policy,Yes,Stop Subject Flight,Yes,No,,Complainant,Male,White,26-35,2023,Taser
+366,Use of force,2023-06-02T04:00:00,2023-06-02T04:00:00,IA2023-0536,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,White,26-35,2023,Physical Force
+367,Use of force,2023-06-02T04:00:00,2023-06-02T04:00:00,IA2023-0536,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,White,26-35,2023,Physical Force
+368,Use of force,2023-06-18T04:00:00,2023-06-18T04:00:00,IA2023-0645,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Female,White,18-25,2023,Physical Force
+369,Use of force,2023-06-26T04:00:00,2023-06-26T04:00:00,IA2023-0745,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown Drugs,Complainant,Male,White,18-25,2023,Physical Force
+370,Use of force,2023-07-04T04:00:00,2023-07-04T04:00:00,IA2023-0904,Completed,Exonerated,No,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,White,36-45,2023,Taser
+371,Use of force,2023-07-05T04:00:00,2023-07-05T04:00:00,IA2023-0661,Completed,Exonerated,No,Maintenance of Order,No,No,,Complainant,No Sex Listed,No Race Listed,Other,2023,Chemical Munitions
+372,Use of force,2023-06-10T04:00:00,2023-06-10T04:00:00,IA2023-0717,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,0-17,2023,Taser
+373,Use of force,2023-06-26T04:00:00,2023-06-26T04:00:00,IA2023-0794,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2023,Taser
+374,Use of force,2023-06-26T04:00:00,2023-06-26T04:00:00,IA2023-0794,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2023,Physical Force
+375,Use of force,2023-06-26T04:00:00,2023-06-26T04:00:00,IA2023-0794,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2023,Taser
+376,Use of force,2023-07-06T04:00:00,2023-07-06T04:00:00,IA2023-0610,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,2023,Taser
+377,Use of force,2023-07-14T04:00:00,2023-07-14T04:00:00,IA2023-0649,Completed,Exonerated,No,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,0-17,2023,Taser
+378,Use of force,2023-07-03T04:00:00,2023-07-03T04:00:00,IA2023-0755,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,36-45,2023,Physical Force
+379,Use of force,2023-07-03T04:00:00,2023-07-03T04:00:00,IA2023-0755,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,36-45,2023,Physical Force
+380,Use of force,2023-07-03T04:00:00,2023-07-03T04:00:00,IA2023-0755,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,36-45,2023,Physical Force
+381,Use of force,2023-07-03T04:00:00,2023-07-03T04:00:00,IA2023-0755,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,36-45,2023,Physical Force
+382,Use of force,2023-07-01T04:00:00,2023-07-01T04:00:00,IA2023-0765,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol and unknown drugs,Complainant,Male,Black,26-35,2023,Taser
+383,Use of force,2023-06-16T04:00:00,2023-06-16T04:00:00,IA2023-0754,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,Other,2023,Physical Force
+384,Use of force,2023-07-19T04:00:00,2023-07-19T04:00:00,IA2023-0767,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,36-45,2023,Physical Force
+385,Use of force,2023-07-23T04:00:00,2023-07-23T04:00:00,IA2023-0644,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol,Complainant,Male,Black,26-35,2023,Taser
+386,Use of force,2023-07-12T04:00:00,2023-07-12T04:00:00,IA2023-0764,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,18-25,2023,Physical Force
+387,Use of force,2023-07-12T04:00:00,2023-07-12T04:00:00,IA2023-0764,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,18-25,2023,Physical Force
+388,Use of force,2023-07-12T04:00:00,2023-07-12T04:00:00,IA2023-0764,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,18-25,2023,Physical Force
+389,Use of force,2023-07-12T04:00:00,2023-07-12T04:00:00,IA2023-0788,Completed,Exonerated,Yes,Facilitate Medical Treatment,No,No,Mentally unstable,Complainant,Male,Black,18-25,2023,Taser
+390,Use of force,2023-04-20T04:00:00,2023-04-20T04:00:00,IA2023-0628,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol and unknown drugs,Complainant,Male,Black,36-45,2023,Choked
+391,Use of force,2023-04-20T04:00:00,2023-04-20T04:00:00,IA2023-0628,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol and unknown drugs,Complainant,Male,Black,36-45,2023,Physical Force
+392,Use of force,2023-04-20T04:00:00,2023-04-20T04:00:00,IA2023-0628,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol and unknown drugs,Complainant,Male,Black,36-45,2023,Physical Force
+393,Use of force,2023-07-22T04:00:00,2023-07-22T04:00:00,IA2023-0630,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Male,White,26-35,2023,Physical Force
+394,Use of force,2023-07-22T04:00:00,2023-07-22T04:00:00,IA2023-0630,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Male,White,26-35,2023,Physical Force
+395,Use of force,2023-07-16T04:00:00,2023-07-16T04:00:00,IA2023-0766,Completed,Exonerated,No,Affect Lawful Arrest,Yes,Yes,Drugs,Complainant,Male,Black,18-25,2023,Physical Force
+396,Use of force,2023-07-16T04:00:00,2023-07-16T04:00:00,IA2023-0766,Completed,Exonerated,No,Affect Lawful Arrest,Yes,Yes,Drugs,Complainant,Male,Black,18-25,2023,Physical Force
+397,Use of force,2023-07-09T04:00:00,2023-07-09T04:00:00,IA2023-0636,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,White,18-25,2023,Physical Force
+398,Use of force,2023-07-25T04:00:00,2023-07-25T04:00:00,IA2023-0732,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2023,Taser
+399,Use of force,2023-07-25T04:00:00,2023-07-25T04:00:00,IA2023-0732,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2023,
+400,Use of force,2023-05-30T04:00:00,2023-05-30T04:00:00,IA2023-0762,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,18-25,2023,Physical Force
+401,Use of force,2023-05-30T04:00:00,2023-05-30T04:00:00,IA2023-0762,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,18-25,2023,Taser
+402,Use of force,2023-07-18T04:00:00,2023-07-18T04:00:00,IA2023-0780,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,26-35,2023,Taser
+403,Use of force,,2023-07-31T04:00:00,IA2023-0790,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,,Taser
+404,Use of force,2023-08-02T04:00:00,2023-08-02T04:00:00,IA2023-0862,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Drugs,Complainant,Female,Black,26-35,2023,Physical Force
+405,Use of force,,2023-06-27T04:00:00,IA2023-0785,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,,Taser
+406,Use of force,,2023-06-27T04:00:00,IA2023-0785,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,,Canine
+407,Use of force,2023-07-26T04:00:00,2023-07-26T04:00:00,IA2023-0757,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Mentally unstable,Complainant,Male,Black,18-25,2023,Taser
+408,Use of force,2023-07-26T04:00:00,2023-07-26T04:00:00,IA2023-0757,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Mentally unstable,Complainant,Male,Black,18-25,2023,Physical Force
+409,Use of force,2023-07-26T04:00:00,2023-07-26T04:00:00,IA2023-0757,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Mentally unstable,Complainant,Male,Black,18-25,2023,Physical Force
+410,Use of force,2023-07-26T04:00:00,2023-07-26T04:00:00,IA2023-0757,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Mentally unstable,Complainant,Male,Black,18-25,2023,Canine
+411,Use of force,2023-07-26T04:00:00,2023-07-26T04:00:00,IA2023-0757,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Mentally unstable,Complainant,Male,Black,18-25,2023,Physical Force
+412,Use of force,2023-07-26T04:00:00,2023-07-26T04:00:00,IA2023-0757,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Mentally unstable,Complainant,Male,Black,18-25,2023,Taser
+413,Use of force,2023-07-29T04:00:00,2023-07-29T04:00:00,IA2023-0898,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2023,Taser
+414,Use of force,2023-07-09T04:00:00,2023-07-09T04:00:00,IA2023-0877,Completed,Exonerated,Yes,Defense of Self,Yes,No,,Complainant,Male,Black,26-35,2023,Taser
+415,Use of force,2023-08-04T04:00:00,2023-08-04T04:00:00,IA2023-0958,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,2023,Taser
+416,Use of force,2023-08-04T04:00:00,2023-08-04T04:00:00,IA2023-0958,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,2023,Taser
+417,Use of force,2023-07-28T04:00:00,2023-07-28T04:00:00,IA2023-0806,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol,Complainant,Male,Black,26-35,2023,Taser
+418,Use of force,2023-08-03T04:00:00,2023-08-03T04:00:00,IA2023-0656,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,26-35,2023,Physical Force
+419,Use of force,2023-08-03T04:00:00,2023-08-03T04:00:00,IA2023-0656,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,26-35,2023,Taser
+420,Use of force,2023-08-03T04:00:00,2023-08-03T04:00:00,IA2023-0905,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,Yes,,Complainant,Male,Black,26-35,2023,Physical Force
+421,Use of force,2023-08-03T04:00:00,2023-08-03T04:00:00,IA2023-0905,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,Yes,,Complainant,Male,Black,26-35,2023,Taser
+422,Use of force,2023-06-17T04:00:00,2023-06-17T04:00:00,IA2023-0974,Completed,Partially Sustained,Yes,Defense of Another,Yes,No,None detected,Complainant,Female,Black,18-25,2023,Taser
+423,Use of force,2023-07-31T04:00:00,2023-07-31T04:00:00,IA2023-0867,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,26-35,2023,Taser
+424,Use of force,2023-07-21T04:00:00,2023-07-25T04:00:00,IA2023-0742,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,None detected,Complainant,Male,Black,18-25,2023,Taser
+425,Use of force,2023-08-06T04:00:00,2023-08-06T04:00:00,IA2023-0968,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,26-35,2023,Taser
+426,Use of force,2023-08-12T04:00:00,2023-08-12T04:00:00,IA2023-1108,Completed,Exonerated,Yes,Defense of Another,Yes,No,Alcohol,Complainant,Male,White,26-35,2023,Taser
+427,Use of force,2023-07-19T04:00:00,2023-08-07T04:00:00,IA2023-0792,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2023,Physical Force
+428,Use of force,2023-08-20T04:00:00,2023-08-20T04:00:00,IA2023-1194,Completed,Exonerated,Yes,Defense of Self,Yes,No,Alcohol,Complainant,Female,Black,18-25,2023,Physical Force
+429,Use of force,2023-07-22T04:00:00,2023-07-22T04:00:00,IA2023-0897,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Chemical Munitions
+430,Use of force,2023-07-22T04:00:00,2023-07-22T04:00:00,IA2023-0897,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Chemical Munitions
+431,Use of force,2023-07-22T04:00:00,2023-07-22T04:00:00,IA2023-0897,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Chemical Munitions
+432,Use of force,2023-07-22T04:00:00,2023-07-22T04:00:00,IA2023-0897,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Chemical Munitions
+433,Use of force,2023-07-22T04:00:00,2023-07-22T04:00:00,IA2023-0897,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Chemical Munitions
+434,Use of force,2023-07-22T04:00:00,2023-07-22T04:00:00,IA2023-0897,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Chemical Munitions
+435,Use of force,2023-07-22T04:00:00,2023-07-22T04:00:00,IA2023-0897,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Chemical Munitions
+436,Use of force,2023-07-22T04:00:00,2023-07-22T04:00:00,IA2023-0897,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Chemical Munitions
+437,Use of force,2023-07-22T04:00:00,2023-07-22T04:00:00,IA2023-0897,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Chemical Munitions
+438,Use of force,2023-07-22T04:00:00,2023-07-22T04:00:00,IA2023-0897,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Chemical Munitions
+439,Use of force,2023-08-14T04:00:00,2023-08-14T04:00:00,IA2023-0896,Completed,Exonerated,Yes,Defense of Another,Yes,No,None detected,Complainant,Male,Black,26-35,2023,Taser
+440,Use of force,2023-08-30T04:00:00,2023-08-30T04:00:00,IA2023-0888,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,0-17,2023,Taser
+441,Use of force,2023-08-30T04:00:00,2023-08-30T04:00:00,IA2023-0888,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,0-17,2023,Taser
+442,Use of force,2023-08-16T04:00:00,2023-08-16T04:00:00,IA2023-0977,Completed,Exonerated,No,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,0-17,2023,Taser
+443,Use of force,2023-08-25T04:00:00,2023-08-25T04:00:00,IA2023-1053,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,26-35,2023,Taser
+444,Use of force,2023-08-25T04:00:00,2023-08-25T04:00:00,IA2023-1053,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,26-35,2023,Taser
+445,Use of force,2023-08-25T04:00:00,2023-08-25T04:00:00,IA2023-1053,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,26-35,2023,Physical Force
+446,Use of force,2023-08-25T04:00:00,2023-08-25T04:00:00,IA2023-1053,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,26-35,2023,Physical Force
+447,Use of force,2023-09-01T04:00:00,2023-09-01T04:00:00,IA2023-1113,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2023,Taser
+448,Use of force,2023-09-01T04:00:00,2023-09-01T04:00:00,IA2023-1113,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2023,
+449,Use of force,2023-09-02T04:00:00,2023-09-02T04:00:00,IA2023-1054,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2023,Taser
+450,Use of force,2023-09-10T04:00:00,2023-09-10T04:00:00,IA2023-0798,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol and unknown drugs,Complainant,Male,White,26-35,2023,Physical Force
+451,Use of force,2023-09-10T04:00:00,2023-09-10T04:00:00,IA2023-0984,Completed,Exonerated,Yes,Defense of Another,Yes,No,None detected,Complainant,Male,Black,18-25,2023,Taser
+452,Use of force,2023-09-05T04:00:00,2023-09-05T04:00:00,IA2023-0889,Completed,Exonerated,Yes,Stop Self-Harming Behavior,Yes,No,Drugs,Complainant,Male,White,26-35,2023,Pepper Spray
+453,Use of force,2023-09-05T04:00:00,2023-09-05T04:00:00,IA2023-0889,Completed,Exonerated,Yes,Stop Self-Harming Behavior,Yes,No,Drugs,Complainant,Male,White,26-35,2023,Physical Force
+454,Use of force,2023-09-03T04:00:00,2023-09-03T04:00:00,IA2023-1129,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol,Complainant,Male,White,18-25,2023,Physical Force
+455,Use of force,2023-09-03T04:00:00,2023-09-03T04:00:00,IA2023-1129,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol,Complainant,Male,White,18-25,2023,Taser
+456,Use of force,2023-09-07T04:00:00,2023-09-07T04:00:00,IA2023-1085,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2023,Physical Force
+457,Use of force,2023-09-07T04:00:00,2023-09-07T04:00:00,IA2023-1085,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2023,Physical Force
+458,Use of force,2023-08-25T04:00:00,2023-08-25T04:00:00,IA2023-0884,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,2023,Physical Force
+459,Use of force,2023-08-31T04:00:00,2023-08-31T04:00:00,IA2023-0981,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,18-25,2023,Physical Force
+460,Use of force,2023-08-31T04:00:00,2023-08-31T04:00:00,IA2023-0981,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,18-25,2023,Physical Force
+461,Use of force,2023-09-23T04:00:00,2023-09-23T04:00:00,IA2023-1071,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,,Complainant,Female,Black,36-45,2023,Taser
+462,Use of force,2023-09-18T04:00:00,2023-09-18T04:00:00,IA2023-1086,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,36-45,2023,Taser
+463,Use of force,2023-09-18T04:00:00,2023-09-18T04:00:00,IA2023-1086,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,36-45,2023,Taser
+464,Use of force,2023-10-06T04:00:00,2023-10-06T04:00:00,IA2023-1060,Completed,Exonerated,No,Maintenance of Order,No,No,,Complainant,Male,Black,Other,2023,Chemical Munitions
+465,Use of force,2023-09-28T04:00:00,2023-09-28T04:00:00,IA2023-1059,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,36-45,2023,Physical Force
+466,Use of force,2023-09-28T04:00:00,2023-09-28T04:00:00,IA2023-1059,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,36-45,2023,Physical Force
+467,Use of force,2023-10-03T04:00:00,2023-10-03T04:00:00,IA2023-1074,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol,Complainant,Male,Black,36-45,2023,Pepper Spray
+468,Use of force,2023-10-01T04:00:00,2023-10-01T04:00:00,IA2023-1269,Completed,Exonerated,Yes,Defense of Another,No,No,Alcohol,Complainant,Male,Black,26-35,2023,Taser
+469,Use of force,2023-10-09T04:00:00,2023-10-09T04:00:00,IA2023-1077,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,26-35,2023,Taser
+470,Use of force,2023-10-01T04:00:00,2023-10-01T04:00:00,IA2023-1111,Completed,Exonerated,Yes,Defense of Another,Yes,No,Unknown,Complainant,Male,White,18-25,2023,Taser
+471,Use of force,2023-10-01T04:00:00,2023-10-01T04:00:00,IA2023-1111,Completed,Exonerated,Yes,Defense of Another,Yes,No,Unknown,Complainant,Male,White,18-25,2023,Taser
+472,Use of force,2023-09-13T04:00:00,2023-09-13T04:00:00,IA2023-1065,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Female,Black,26-35,2023,Physical Force
+473,Use of force,2023-09-13T04:00:00,2023-09-13T04:00:00,IA2023-1065,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Female,Black,26-35,2023,Physical Force
+474,Use of force,2023-10-14T04:00:00,2023-10-14T04:00:00,IA2023-1093,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,26-35,2023,Taser
+475,Use of force,2023-10-14T04:00:00,2023-10-14T04:00:00,IA2023-1093,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,26-35,2023,Taser
+476,Use of force,2023-10-01T04:00:00,2023-10-01T04:00:00,IA2023-1003,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2023,Physical Force
+477,Use of force,2023-10-15T04:00:00,2023-10-15T04:00:00,IA2023-1118,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,36-45,2023,Bean Bags
+478,Use of force,2023-10-27T04:00:00,2023-10-27T04:00:00,IA2023-1263,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Physical Force
+479,Use of force,2023-10-27T04:00:00,2023-10-27T04:00:00,IA2023-1263,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Physical Force
+480,Use of force,2023-10-27T04:00:00,2023-10-27T04:00:00,IA2023-1263,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,26-35,2023,Physical Force
+481,Use of force,2023-10-17T04:00:00,2023-10-17T04:00:00,IA2023-0987,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,>55,2023,Physical Force
+482,Use of force,2023-10-17T04:00:00,2023-10-17T04:00:00,IA2023-0987,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,>55,2023,Physical Force
+483,Use of force,2023-10-11T04:00:00,2023-10-11T04:00:00,IA2023-1117,Completed,Partially Sustained,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Hispanic,26-35,2023,Taser
+484,Use of force,2023-10-17T04:00:00,2023-10-17T04:00:00,IA2023-1095,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,>55,2023,Physical Force
+485,Use of force,2023-10-20T04:00:00,2023-10-20T04:00:00,IA2023-1096,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,0-17,2023,Taser
+486,Use of force,2023-10-21T04:00:00,2023-10-21T04:00:00,IA2023-1101,Completed,Exonerated,No,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Black,0-17,2023,Taser
+487,Use of force,2023-10-25T04:00:00,2023-10-25T04:00:00,IA2023-1264,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,26-35,2023,Taser
+488,Use of force,2023-10-25T04:00:00,2023-10-25T04:00:00,IA2023-1264,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,26-35,2023,
+489,Use of force,2023-10-18T04:00:00,2023-10-18T04:00:00,IA2023-1048,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2023,Physical Force
+490,Use of force,2023-10-20T04:00:00,2023-10-20T04:00:00,IA2023-1100,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2023,Taser
+491,Use of force,2023-09-09T04:00:00,2023-09-09T04:00:00,IA2023-1114,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,18-25,2023,Taser
+492,Use of force,2023-10-05T04:00:00,2023-10-05T04:00:00,IA2023-1115,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,2023,Taser
+493,Use of force,2023-10-12T04:00:00,2023-10-12T04:00:00,IA2023-1266,Completed,Exonerated,No,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,Other,2023,Physical Force
+494,Use of force,2023-11-05T04:00:00,2023-11-05T04:00:00,IA2023-1087,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,0-17,2023,Physical Force
+495,Use of force,2023-10-07T04:00:00,2023-10-07T04:00:00,IA2023-1267,Completed,Partially Sustained,Yes,Stop Subject Flight,Yes,Yes,Alcohol,Complainant,Male,Black,18-25,2023,Taser
+496,Use of force,2023-10-07T04:00:00,2023-10-07T04:00:00,IA2023-1267,Completed,Partially Sustained,Yes,Stop Subject Flight,Yes,Yes,Alcohol,Complainant,Male,Black,18-25,2023,Physical Force
+497,Use of force,2023-11-01T04:00:00,2023-11-01T04:00:00,IA2023-1128,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,Black,0-17,2023,Taser
+498,Use of force,2023-11-01T04:00:00,2023-11-01T04:00:00,IA2023-1128,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,Black,0-17,2023,Taser
+499,Use of force,2023-10-21T04:00:00,2023-10-21T04:00:00,IA2023-1196,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown Drugs,Complainant,Male,White,46-55,2023,Taser
+500,Use of force,2023-11-08T05:00:00,2023-11-08T05:00:00,IA2023-1203,Completed,Exonerated,Yes,Stop Subject Flight,No,No,Alcohol,Complainant,Male,Black,36-45,2023,Taser
+501,Use of force,2023-11-18T05:00:00,2023-11-18T05:00:00,IA2023-1205,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Mentally unstable,Complainant,Male,Black,36-45,2023,Taser
+502,Use of force,2023-11-06T05:00:00,2023-11-06T05:00:00,IA2023-1262,Completed,Partially Sustained,Yes,Stop Subject Flight,No,No,Unknown Drugs,Complainant,Female,Black,18-25,2023,Taser
+503,Use of force,2023-11-23T05:00:00,2023-11-23T05:00:00,IA2023-1260,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,White,36-45,2023,Taser
+504,Use of force,2023-11-22T05:00:00,2023-11-22T05:00:00,IA2023-1261,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,18-25,2023,Taser
+505,Use of force,2023-12-08T05:00:00,2023-12-08T05:00:00,IA2023-1136,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,Other,2023,Physical Force
+506,Use of force,2023-12-08T05:00:00,2023-12-08T05:00:00,IA2023-1136,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,Other,2023,Taser
+507,Use of force,2023-12-03T05:00:00,2023-12-03T05:00:00,IA2023-1258,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol and unknown drugs,Complainant,Male,White,26-35,2023,Physical Force
+508,Use of force,2023-12-01T05:00:00,2023-12-01T05:00:00,IA2023-1259,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Mentally unstable,Complainant,Male,White,26-35,2023,Taser
+509,Use of force,2023-12-01T05:00:00,2023-12-01T05:00:00,IA2023-1259,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Mentally unstable,Complainant,Male,White,26-35,2023,Taser
+510,Use of force,2023-12-13T05:00:00,2023-12-13T05:00:00,IA2023-1254,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2023,Canine
+511,Use of force,2023-12-14T05:00:00,2023-12-14T05:00:00,IA2023-1253,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,0-17,2023,Taser
+512,Use of force,2023-12-14T05:00:00,2023-12-14T05:00:00,IA2023-1253,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,0-17,2023,Taser
+513,Use of force,2023-12-08T05:00:00,2023-12-08T05:00:00,IA2023-1255,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,46-55,2023,Physical Force
+514,Use of force,2023-12-08T05:00:00,2023-12-08T05:00:00,IA2023-1255,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,46-55,2023,Physical Force
+515,Use of force,2023-12-08T05:00:00,2023-12-08T05:00:00,IA2023-1255,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,46-55,2023,Physical Force
+516,Use of force,2023-12-08T05:00:00,2023-12-08T05:00:00,IA2023-1255,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,46-55,2023,Physical Force
+517,Use of force,2023-12-08T05:00:00,2023-12-08T05:00:00,IA2023-1255,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,46-55,2023,Physical Force
+518,Use of force,2023-12-05T05:00:00,2023-12-05T05:00:00,IA2023-1257,Completed,Partially Sustained,No,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,36-45,2023,Physical Force
+519,Use of force,2023-12-25T05:00:00,2023-12-25T05:00:00,IA2023-1250,Completed,Exonerated,Yes,Stop Self-Harming Behavior,No,No,Drugs,Complainant,Male,Black,46-55,2023,Pepper Spray
+520,Use of force,2023-12-27T05:00:00,2023-12-27T05:00:00,IA2023-1248,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,White,36-45,2023,Physical Force
+521,Use of force,2023-12-27T05:00:00,2023-12-27T05:00:00,IA2023-1248,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,White,36-45,2023,Physical Force
+522,Use of force,2023-12-16T05:00:00,2023-12-16T05:00:00,IA2023-1251,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,>55,2023,Other
+523,Use of force,2023-12-16T05:00:00,2023-12-16T05:00:00,IA2023-1251,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,>55,2023,Other
+524,Use of force,2023-12-16T05:00:00,2023-12-16T05:00:00,IA2023-1251,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,>55,2023,Physical Force
+525,Use of force,2023-12-16T05:00:00,2023-12-16T05:00:00,IA2023-1251,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,>55,2023,Physical Force
+526,Use of force,2023-12-30T05:00:00,2023-12-30T05:00:00,IA2023-1247,Completed,Partially Sustained,Yes,Stop Subject Flight,Yes,No,Alcohol,Complainant,Male,Black,26-35,2023,Taser
+527,Use of force,2023-12-15T05:00:00,2023-12-15T05:00:00,IA2023-1252,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2023,Taser
+528,Use of force,2023-12-25T05:00:00,2023-12-25T05:00:00,IA2023-1249,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,0-17,2023,Physical Force
+529,Use of force,2023-12-25T05:00:00,2023-12-25T05:00:00,IA2023-1249,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,0-17,2023,Physical Force
+530,Use of force,2024-01-02T05:00:00,2024-01-02T05:00:00,IA2024-0022,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,36-45,2024,Physical Force
+531,Use of force,2024-01-02T05:00:00,2024-01-02T05:00:00,IA2024-0020,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2024,Physical Force
+532,Use of force,2023-10-20T04:00:00,2023-10-20T04:00:00,IA2023-1265,Completed,Exonerated,No,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Black,0-17,2023,Taser
+533,Use of force,2023-10-20T04:00:00,2023-10-20T04:00:00,IA2023-1265,Completed,Exonerated,No,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Black,0-17,2023,Taser
+534,Use of force,2023-11-03T04:00:00,2023-11-10T05:00:00,IA2023-1329,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2023,Physical Force
+535,Use of force,2023-11-03T04:00:00,2023-11-10T05:00:00,IA2023-1329,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2023,Physical Force
+536,Use of force,2023-11-03T04:00:00,2023-11-10T05:00:00,IA2023-1329,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2023,Physical Force
+537,Use of force,2023-11-09T05:00:00,2023-11-09T05:00:00,IA2023-1336,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2023,Physical Force
+538,Use of force,2023-11-13T05:00:00,2023-11-13T05:00:00,IA2023-1337,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol,Complainant,Male,Black,26-35,2023,Taser
+539,Use of force,2001-01-01T05:00:00,2024-01-01T05:00:00,IA2024-0061,Completed,Exonerated,Yes,Stop Self-Harming Behavior,Yes,No,Alcohol,Complainant,Male,White,Other,2001,Pepper Spray
+540,Use of force,2024-01-08T05:00:00,2024-01-08T05:00:00,IA2024-0004,Completed,Exonerated,Yes,Stop Subject Flight,No,No,None detected,Complainant,Male,Black,0-17,2024,Taser
+541,Use of force,2023-12-23T05:00:00,2024-01-23T05:00:00,IA2023-1339,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol and unknown drugs,Complainant,Male,Black,26-35,2023,Taser
+542,Use of force,2024-01-18T05:00:00,2024-01-18T05:00:00,IA2024-0011,Completed,Exonerated,Yes,Stop Subject Flight,No,No,None detected,Complainant,Male,Black,18-25,2024,Taser
+543,Use of force,2024-01-18T05:00:00,2024-01-18T05:00:00,IA2024-0012,Completed,Exonerated,Yes,Stop Subject Flight,No,No,None detected,Complainant,Male,Black,18-25,2024,Taser
+544,Use of force,2024-02-03T05:00:00,2024-02-03T05:00:00,IA2024-0123,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,18-25,2024,Taser
+545,Use of force,2024-02-03T05:00:00,2024-02-03T05:00:00,IA2024-0123,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,18-25,2024,Physical Force
+546,Use of force,2024-02-03T05:00:00,2024-02-03T05:00:00,IA2024-0123,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,18-25,2024,Taser
+547,Use of force,2024-01-25T05:00:00,2024-01-25T05:00:00,IA2024-0049,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Female,Black,36-45,2024,Physical Force
+548,Use of force,2024-01-25T05:00:00,2024-01-25T05:00:00,IA2024-0049,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Female,Black,36-45,2024,Physical Force
+549,Use of force,2024-01-25T05:00:00,2024-01-25T05:00:00,IA2024-0049,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Female,Black,36-45,2024,Taser
+550,Use of force,2024-01-25T05:00:00,2024-01-25T05:00:00,IA2024-0049,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Female,Black,36-45,2024,Physical Force
+551,Use of force,2024-01-25T05:00:00,2024-01-25T05:00:00,IA2024-0049,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Female,Black,36-45,2024,Physical Force
+552,Use of force,2024-01-24T05:00:00,2024-01-24T05:00:00,IA2024-0129,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,>55,2024,Physical Force
+553,Use of force,2024-01-22T05:00:00,2024-01-22T05:00:00,IA2024-0035,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,26-35,2024,Physical Force
+554,Use of force,2024-02-04T05:00:00,2024-02-04T05:00:00,IA2024-0108,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown Drugs,Complainant,Male,Black,36-45,2024,Physical Force
+555,Use of force,2024-01-22T05:00:00,2024-01-22T05:00:00,IA2024-0063,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Physical Force
+556,Use of force,2024-01-22T05:00:00,2024-01-22T05:00:00,IA2024-0063,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Pepper Spray
+557,Use of force,2024-01-22T05:00:00,2024-01-22T05:00:00,IA2024-0063,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Taser
+558,Use of force,2024-01-22T05:00:00,2024-01-22T05:00:00,IA2024-0063,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Taser
+559,Use of force,2024-01-22T05:00:00,2024-01-22T05:00:00,IA2024-0063,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Taser
+560,Use of force,2024-01-22T05:00:00,2024-01-22T05:00:00,IA2024-0063,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Physical Force
+561,Use of force,2024-01-22T05:00:00,2024-01-22T05:00:00,IA2024-0063,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Physical Force
+562,Use of force,2024-01-26T05:00:00,2024-01-26T05:00:00,IA2024-0036,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,0-17,2024,Physical Force
+563,Use of force,2024-02-09T05:00:00,2024-02-09T05:00:00,IA2024-0226,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Taser
+564,Use of force,2024-01-26T05:00:00,2024-01-26T05:00:00,IA2024-0037,Completed,Partially Sustained,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,36-45,2024,Taser
+565,Use of force,2024-02-05T05:00:00,2024-02-05T05:00:00,IA2024-0066,Completed,Exonerated,Yes,Stop Subject Flight,No,No,,Complainant,Male,Black,26-35,2024,Taser
+566,Use of force,2024-02-08T05:00:00,2024-02-08T05:00:00,IA2024-0046,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,Black,36-45,2024,Taser
+567,Use of force,2024-02-07T05:00:00,2024-02-07T05:00:00,IA2024-0043,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,>55,2024,Taser
+568,Use of force,2024-02-07T05:00:00,2024-02-07T05:00:00,IA2024-0043,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,>55,2024,Physical Force
+569,Use of force,2024-02-07T05:00:00,2024-02-07T05:00:00,IA2024-0043,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,>55,2024,Taser
+570,Use of force,2024-02-07T05:00:00,2024-02-07T05:00:00,IA2024-0117,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,18-25,2024,Physical Force
+571,Use of force,2024-02-07T05:00:00,2024-02-07T05:00:00,IA2024-0117,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,18-25,2024,Other
+572,Use of force,2024-02-07T05:00:00,2024-02-07T05:00:00,IA2024-0117,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,18-25,2024,Other
+573,Use of force,2024-02-07T05:00:00,2024-02-07T05:00:00,IA2024-0117,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,18-25,2024,Physical Force
+574,Use of force,2024-02-08T05:00:00,2024-02-08T05:00:00,IA2024-0029,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,36-45,2024,Physical Force
+575,Use of force,2024-02-08T05:00:00,2024-02-08T05:00:00,IA2024-0029,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,36-45,2024,Physical Force
+576,Use of force,2024-02-05T05:00:00,2024-02-05T05:00:00,IA2024-0225,Completed,Exonerated,Yes,Stop Subject Flight,No,No,,Complainant,Male,Black,36-45,2024,Taser
+577,Use of force,2024-02-18T05:00:00,2024-02-18T05:00:00,IA2024-0128,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,36-45,2024,Taser
+578,Use of force,2024-02-18T05:00:00,2024-02-18T05:00:00,IA2024-0128,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,36-45,2024,Physical Force
+579,Use of force,2024-02-18T05:00:00,2024-02-18T05:00:00,IA2024-0128,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,36-45,2024,Taser
+580,Use of force,2024-02-18T05:00:00,2024-02-18T05:00:00,IA2024-0128,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,36-45,2024,Physical Force
+581,Use of force,2024-02-18T05:00:00,2024-02-18T05:00:00,IA2024-0128,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,Black,36-45,2024,Taser
+582,Use of force,2024-02-18T05:00:00,2024-02-18T05:00:00,IA2024-0121,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,36-45,2024,Taser
+583,Use of force,2024-02-01T05:00:00,2024-02-01T05:00:00,IA2024-0233,Completed,Partially Sustained,Yes,Stop Subject Flight,No,Yes,Drugs,Complainant,Male,Black,36-45,2024,Taser
+584,Use of force,2024-02-01T05:00:00,2024-02-01T05:00:00,IA2024-0233,Completed,Partially Sustained,Yes,Stop Subject Flight,No,Yes,Drugs,Complainant,Male,Black,36-45,2024,Physical Force
+585,Use of force,2024-01-30T05:00:00,2024-01-30T05:00:00,IA2024-0098,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2024,Taser
+586,Use of force,2024-02-25T05:00:00,2024-02-25T05:00:00,IA2024-0122,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,18-25,2024,Physical Force
+587,Use of force,2024-02-25T05:00:00,2024-02-25T05:00:00,IA2024-0122,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,18-25,2024,Taser
+588,Use of force,2024-02-25T05:00:00,2024-02-25T05:00:00,IA2024-0122,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,18-25,2024,Physical Force
+589,Use of force,2024-02-12T05:00:00,2024-02-12T05:00:00,IA2024-0392,Completed,Partially Sustained,Yes,Affect Lawful Arrest,No,No,Mentally unstable,Complainant,Male,Hispanic,26-35,2024,
+590,Use of force,2024-02-12T05:00:00,2024-02-12T05:00:00,IA2024-0392,Completed,Partially Sustained,Yes,Affect Lawful Arrest,No,No,Mentally unstable,Complainant,Male,Hispanic,26-35,2024,Taser
+591,Use of force,2023-11-09T05:00:00,2023-11-09T05:00:00,IA2023-1340,Completed,Exonerated,Yes,Maintenance of Order,No,No,Alcohol,Complainant,Male,Black,26-35,2023,Pepper Spray
+592,Use of force,2023-11-09T05:00:00,2023-11-09T05:00:00,IA2023-1341,Completed,Exonerated,No,Maintenance of Order,No,No,Alcohol,Complainant,Female,White,18-25,2023,Pepper Spray
+593,Use of force,2024-02-06T05:00:00,2024-02-06T05:00:00,IA2024-0248,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Taser
+594,Use of force,2024-03-03T05:00:00,2024-03-03T05:00:00,IA2024-0218,Completed,Exonerated,Yes,Stop Self-Harming Behavior,Yes,No,Mentally unstable,Complainant,Male,White,>55,2024,Taser
+595,Use of force,2024-03-04T05:00:00,2024-03-04T05:00:00,IA2024-0229,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,26-35,2024,Taser
+596,Use of force,2024-03-19T04:00:00,2024-03-19T04:00:00,IA2024-0234,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Mentally unstable,Complainant,Male,Black,26-35,2024,Taser
+597,Use of force,2024-03-19T04:00:00,2024-03-19T04:00:00,IA2024-0234,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Mentally unstable,Complainant,Male,Black,26-35,2024,Taser
+598,Use of force,2024-03-13T04:00:00,2024-03-13T04:00:00,IA2024-0134,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,36-45,2024,Canine
+599,Use of force,2024-03-04T05:00:00,2024-03-04T05:00:00,IA2024-0137,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,36-45,2024,Pepper Spray
+600,Use of force,2024-03-14T04:00:00,2024-03-14T04:00:00,IA2024-0138,Completed,Exonerated,No,Defense of Self,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2024,Taser
+601,Use of force,2024-03-23T04:00:00,2024-03-23T04:00:00,IA2024-0252,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Taser
+602,Use of force,2024-03-23T04:00:00,2024-03-23T04:00:00,IA2024-0252,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Taser
+603,Use of force,2024-03-22T04:00:00,2024-03-22T04:00:00,IA2024-0251,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,Black,36-45,2024,Physical Force
+604,Use of force,2024-03-13T04:00:00,2024-03-13T04:00:00,IA2024-0151,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Taser
+605,Use of force,2024-03-13T04:00:00,2024-03-13T04:00:00,IA2024-0151,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Taser
+606,Use of force,2024-03-31T04:00:00,2024-03-31T04:00:00,IA2024-0350,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol,Complainant,Male,Black,26-35,2024,Taser
+607,Use of force,2024-03-31T04:00:00,2024-03-31T04:00:00,IA2024-0350,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol,Complainant,Male,Black,26-35,2024,Taser
+608,Use of force,2024-03-14T04:00:00,2024-03-14T04:00:00,IA2024-0154,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,46-55,2024,Pepper Spray
+609,Use of force,2024-04-04T04:00:00,2024-04-04T04:00:00,IA2024-0262,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Physical Force
+610,Use of force,2024-04-04T04:00:00,2024-04-04T04:00:00,IA2024-0262,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Physical Force
+611,Use of force,2024-03-28T04:00:00,2024-03-28T04:00:00,IA2024-0165,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,26-35,2024,Physical Force
+612,Use of force,2024-03-29T04:00:00,2024-03-29T04:00:00,IA2024-0254,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Taser
+613,Use of force,2024-03-30T04:00:00,2024-03-30T04:00:00,IA2024-0257,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Unknown,Complainant,Male,White,18-25,2024,Physical Force
+614,Use of force,2024-04-14T04:00:00,2024-04-14T04:00:00,IA2024-0236,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,18-25,2024,Physical Force
+615,Use of force,2024-04-14T04:00:00,2024-04-14T04:00:00,IA2024-0236,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,18-25,2024,Physical Force
+616,Use of force,2024-04-14T04:00:00,2024-04-14T04:00:00,IA2024-0236,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,18-25,2024,Physical Force
+617,Use of force,2024-04-16T04:00:00,2024-04-16T04:00:00,IA2024-0271,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,18-25,2024,Pepper Spray
+618,Use of force,2024-03-29T04:00:00,2024-03-29T04:00:00,IA2024-0322,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2024,Physical Force
+619,Use of force,2024-03-29T04:00:00,2024-03-29T04:00:00,IA2024-0322,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2024,Physical Force
+620,Use of force,2024-04-06T04:00:00,2024-04-06T04:00:00,IA2024-0323,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,0-17,2024,Physical Force
+621,Use of force,2024-04-06T04:00:00,2024-04-06T04:00:00,IA2024-0323,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,0-17,2024,Taser
+622,Use of force,2024-04-14T04:00:00,2024-04-14T04:00:00,IA2024-0281,Completed,Exonerated,Yes,Defense of Self,Yes,No,Alcohol,Complainant,Male,White,36-45,2024,Taser
+623,Use of force,2024-04-16T04:00:00,2024-04-16T04:00:00,IA2024-0270,Completed,Exonerated,No,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,0-17,2024,Pepper Spray
+624,Use of force,2024-05-05T04:00:00,2024-05-08T04:00:00,IA2024-0488,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Male,Black,26-35,2024,Pepper Spray
+625,Use of force,2024-05-11T04:00:00,2024-05-11T04:00:00,IA2024-0399,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Taser
+626,Use of force,2024-04-29T04:00:00,2024-04-29T04:00:00,IA2024-0326,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,,Complainant,Male,Black,18-25,2024,Taser
+627,Use of force,2024-05-17T04:00:00,2024-05-17T04:00:00,IA2024-0303,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,26-35,2024,Physical Force
+628,Use of force,2024-05-17T04:00:00,2024-05-17T04:00:00,IA2024-0303,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,26-35,2024,Physical Force
+629,Use of force,2024-05-13T04:00:00,2024-05-13T04:00:00,IA2024-0397,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,No Race Listed,26-35,2024,
+630,Use of force,2024-05-13T04:00:00,2024-05-13T04:00:00,IA2024-0397,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,No Race Listed,26-35,2024,Taser
+631,Use of force,2024-05-19T04:00:00,2024-05-19T04:00:00,IA2024-0327,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,26-35,2024,Taser
+632,Use of force,2024-05-19T04:00:00,2024-05-19T04:00:00,IA2024-0327,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,26-35,2024,Taser
+633,Use of force,2024-05-13T04:00:00,2024-05-13T04:00:00,IA2024-0302,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Physical Force
+634,Use of force,2024-05-13T04:00:00,2024-05-13T04:00:00,IA2024-0302,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Physical Force
+635,Use of force,2024-05-13T04:00:00,2024-05-13T04:00:00,IA2024-0302,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Physical Force
+636,Use of force,2024-05-04T04:00:00,2024-05-04T04:00:00,IA2024-0393,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Black,>55,2024,Physical Force
+637,Use of force,2024-05-04T04:00:00,2024-05-04T04:00:00,IA2024-0393,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Black,>55,2024,Taser
+638,Use of force,2024-05-21T04:00:00,2024-05-21T04:00:00,IA2024-0418,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Drugs,Complainant,Male,White,26-35,2024,Physical Force
+639,Use of force,2024-05-24T04:00:00,2024-05-24T04:00:00,IA2024-0403,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol,Complainant,Female,Black,18-25,2024,Taser
+640,Use of force,2024-06-09T04:00:00,2024-06-09T04:00:00,IA2024-0491,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol,Complainant,Male,Black,26-35,2024,Taser
+641,Use of force,2024-06-09T04:00:00,2024-06-09T04:00:00,IA2024-0491,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol,Complainant,Male,Black,26-35,2024,Taser
+642,Use of force,2024-05-27T04:00:00,2024-05-27T04:00:00,IA2024-0502,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Female,Black,0-17,2024,Taser
+643,Use of force,2024-05-27T04:00:00,2024-05-27T04:00:00,IA2024-0502,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Female,Black,0-17,2024,Taser
+644,Use of force,2024-05-27T04:00:00,2024-05-27T04:00:00,IA2024-0502,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Female,Black,0-17,2024,Taser
+645,Use of force,2024-05-27T04:00:00,2024-05-27T04:00:00,IA2024-0502,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Female,Black,0-17,2024,Taser
+646,Use of force,2024-05-27T04:00:00,2024-05-27T04:00:00,IA2024-0502,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Female,Black,0-17,2024,Taser
+647,Use of force,2024-05-27T04:00:00,2024-05-27T04:00:00,IA2024-0502,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Female,Black,0-17,2024,Taser
+648,Use of force,2024-06-05T04:00:00,2024-06-05T04:00:00,IA2024-0428,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Physical Force
+649,Use of force,2024-06-05T04:00:00,2024-06-05T04:00:00,IA2024-0428,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Physical Force
+650,Use of force,2024-06-01T04:00:00,2024-06-01T04:00:00,IA2024-0413,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown Drugs,Complainant,Male,White,46-55,2024,Physical Force
+651,Use of force,2024-06-01T04:00:00,2024-06-01T04:00:00,IA2024-0413,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown Drugs,Complainant,Male,White,46-55,2024,Physical Force
+652,Use of force,2024-05-19T04:00:00,2024-05-19T04:00:00,IA2024-0422,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,36-45,2024,Taser
+653,Use of force,2024-05-19T04:00:00,2024-05-19T04:00:00,IA2024-0422,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,36-45,2024,Taser
+654,Use of force,2024-05-19T04:00:00,2024-05-19T04:00:00,IA2024-0422,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,36-45,2024,Physical Force
+655,Use of force,2024-05-05T04:00:00,2024-05-05T04:00:00,IA2024-0487,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Male,Black,26-35,2024,Pepper Spray
+656,Use of force,2024-06-14T04:00:00,2024-06-14T04:00:00,IA2024-0573,Completed,Exonerated,No,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,36-45,2024,Physical Force
+657,Use of force,2024-05-27T04:00:00,2024-05-27T04:00:00,IA2024-0503,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,0-17,2024,Physical Force
+658,Use of force,2024-05-27T04:00:00,2024-05-27T04:00:00,IA2024-0503,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,0-17,2024,Physical Force
+659,Use of force,2024-06-12T04:00:00,2024-06-12T04:00:00,IA2024-0416,Completed,Exonerated,Yes,Stop Subject Flight,No,No,None detected,Complainant,Male,Black,18-25,2024,Taser
+660,Use of force,2024-06-18T04:00:00,2024-06-18T04:00:00,IA2024-0484,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,Unknown Drugs,Complainant,Male,White,36-45,2024,Taser
+661,Use of force,2024-06-18T04:00:00,2024-06-18T04:00:00,IA2024-0484,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,Unknown Drugs,Complainant,Male,White,36-45,2024,Physical Force
+662,Use of force,2024-06-18T04:00:00,2024-06-18T04:00:00,IA2024-0484,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,Unknown Drugs,Complainant,Male,White,36-45,2024,Taser
+663,Use of force,,2024-05-22T04:00:00,IA2024-0535,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,Other,,Physical Force
+664,Use of force,2024-06-30T04:00:00,2024-06-30T04:00:00,IA2024-0513,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,Black,36-45,2024,Physical Force
+665,Use of force,2024-06-30T04:00:00,2024-06-30T04:00:00,IA2024-0513,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,Black,36-45,2024,Taser
+666,Use of force,2024-06-30T04:00:00,2024-06-30T04:00:00,IA2024-0513,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,Black,36-45,2024,Taser
+667,Use of force,2024-06-23T04:00:00,2024-07-01T04:00:00,IA2024-0427,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,>55,2024,Physical Force
+668,Use of force,2024-06-23T04:00:00,2024-07-01T04:00:00,IA2024-0427,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,>55,2024,Physical Force
+669,Use of force,2024-07-09T04:00:00,2024-07-09T04:00:00,IA2024-0538,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,36-45,2024,Physical Force
+670,Use of force,2024-07-09T04:00:00,2024-07-09T04:00:00,IA2024-0538,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,36-45,2024,Physical Force
+671,Use of force,2024-07-10T04:00:00,2024-07-10T04:00:00,IA2024-0539,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,46-55,2024,Taser
+672,Use of force,2024-07-11T04:00:00,2024-07-11T04:00:00,IA2024-0476,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,36-45,2024,Physical Force
+673,Use of force,2024-07-17T04:00:00,2024-07-17T04:00:00,IA2024-0584,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,>55,2024,Physical Force
+674,Use of force,2024-06-29T04:00:00,2024-06-29T04:00:00,IA2024-0580,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Drugs,Complainant,Male,White,18-25,2024,Taser
+675,Use of force,2024-07-21T04:00:00,2024-07-21T04:00:00,IA2024-0549,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,White,46-55,2024,Taser
+676,Use of force,2024-07-21T04:00:00,2024-07-21T04:00:00,IA2024-0549,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,White,46-55,2024,Physical Force
+677,Use of force,2024-07-21T04:00:00,2024-07-21T04:00:00,IA2024-0549,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,White,46-55,2024,Physical Force
+678,Use of force,2024-07-21T04:00:00,2024-07-21T04:00:00,IA2024-0549,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,White,46-55,2024,Physical Force
+679,Use of force,2024-07-10T04:00:00,2024-07-10T04:00:00,IA2024-0527,Completed,Exonerated,No,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,26-35,2024,Physical Force
+680,Use of force,2024-07-10T04:00:00,2024-07-10T04:00:00,IA2024-0548,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2024,Taser
+681,Use of force,2024-07-18T04:00:00,2024-07-18T04:00:00,IA2024-0585,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Physical Force
+682,Use of force,2024-07-18T04:00:00,2024-07-18T04:00:00,IA2024-0585,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Physical Force
+683,Use of force,2024-07-18T04:00:00,2024-07-18T04:00:00,IA2024-0585,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Physical Force
+684,Use of force,2024-07-28T04:00:00,2024-07-28T04:00:00,IA2024-0558,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Male,Black,46-55,2024,Taser
+685,Use of force,2024-07-28T04:00:00,2024-07-28T04:00:00,IA2024-0558,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Male,Black,46-55,2024,Physical Force
+686,Use of force,2024-07-28T04:00:00,2024-07-28T04:00:00,IA2024-0558,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Male,Black,46-55,2024,Taser
+687,Use of force,2024-07-28T04:00:00,2024-07-28T04:00:00,IA2024-0558,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Male,Black,46-55,2024,Physical Force
+688,Use of force,2024-07-23T04:00:00,2024-07-23T04:00:00,IA2024-0563,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Canine
+689,Use of force,2024-07-24T04:00:00,2024-07-24T04:00:00,IA2024-0587,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,26-35,2024,Physical Force
+690,Use of force,2024-07-24T04:00:00,2024-07-24T04:00:00,IA2024-0587,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,26-35,2024,Taser
+691,Use of force,2024-07-29T04:00:00,2024-07-29T04:00:00,IA2024-0564,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,White,0-17,2024,Physical Force
+692,Firearm discharge,2024-06-29T04:00:00,2024-06-29T04:00:00,IA2024-0498,Completed,Exonerated,No,,No,No,Unknown,Complainant,Male,Black,0-17,2024,Firearm
+693,Firearm discharge,2024-06-29T04:00:00,2024-06-29T04:00:00,IA2024-0498,Completed,Exonerated,No,,No,No,Unknown,Complainant,Male,Black,0-17,2024,Firearm
+694,Use of force,2024-07-21T04:00:00,2024-07-21T04:00:00,IA2024-0550,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,26-35,2024,Physical Force
+695,Use of force,2024-07-23T04:00:00,2024-07-23T04:00:00,IA2024-0551,Completed,Exonerated,Yes,Defense of Another,No,No,Unknown,Complainant,Female,Black,26-35,2024,Taser
+696,Use of force,2024-07-25T04:00:00,2024-07-25T04:00:00,IA2024-0608,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Mentally unstable,Complainant,Male,Black,36-45,2024,Other Less Lethal Munit
+697,Use of force,2024-07-07T04:00:00,2024-07-07T04:00:00,IA2024-0582,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Taser
+698,Use of force,2024-08-04T04:00:00,2024-08-04T04:00:00,IA2024-0689,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Male,Hispanic,26-35,2024,Physical Force
+699,Use of force,2024-08-04T04:00:00,2024-08-04T04:00:00,IA2024-0689,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Male,Hispanic,26-35,2024,Physical Force
+700,Use of force,2024-08-04T04:00:00,2024-08-04T04:00:00,IA2024-0689,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Male,Hispanic,26-35,2024,Physical Force
+701,Use of force,2024-07-13T04:00:00,2024-07-17T04:00:00,IA2024-0688,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Taser
+702,Use of force,2024-07-24T04:00:00,2024-07-24T04:00:00,IA2024-0631,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,White,46-55,2024,Physical Force
+703,Use of force,2024-07-27T04:00:00,2024-07-27T04:00:00,IA2024-0609,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,White,>55,2024,Physical Force
+704,Use of force,2024-07-27T04:00:00,2024-07-27T04:00:00,IA2024-0609,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,White,>55,2024,Taser
+705,Use of force,2024-07-27T04:00:00,2024-07-27T04:00:00,IA2024-0609,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,White,>55,2024,Pepper Spray
+706,Use of force,2024-07-27T04:00:00,2024-07-27T04:00:00,IA2024-0609,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,White,>55,2024,Pepper Spray
+707,Use of force,2024-07-27T04:00:00,2024-07-27T04:00:00,IA2024-0609,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,White,>55,2024,Taser
+708,Use of force,2024-07-27T04:00:00,2024-07-27T04:00:00,IA2024-0609,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,White,>55,2024,Taser
+709,Use of force,2024-07-27T04:00:00,2024-07-27T04:00:00,IA2024-0609,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,White,>55,2024,Taser
+710,Use of force,2024-07-27T04:00:00,2024-07-27T04:00:00,IA2024-0609,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,White,>55,2024,Pepper Spray
+711,Use of force,2024-07-27T04:00:00,2024-07-27T04:00:00,IA2024-0609,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,White,>55,2024,Physical Force
+712,Use of force,2024-07-27T04:00:00,2024-07-27T04:00:00,IA2024-0609,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,White,>55,2024,Taser
+713,Use of force,2024-07-27T04:00:00,2024-07-27T04:00:00,IA2024-0609,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,White,>55,2024,Taser
+714,Use of force,2024-07-27T04:00:00,2024-07-27T04:00:00,IA2024-0609,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,White,>55,2024,Physical Force
+715,Use of force,2024-08-10T04:00:00,2024-08-10T04:00:00,IA2024-0611,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,36-45,2024,Taser
+716,Use of force,2024-08-10T04:00:00,2024-08-10T04:00:00,IA2024-0611,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,36-45,2024,Taser
+717,Use of force,2024-08-11T04:00:00,2024-08-11T04:00:00,IA2024-0612,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,36-45,2024,Taser
+718,Use of force,2024-08-05T04:00:00,2024-08-05T04:00:00,IA2024-0605,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Taser
+719,Use of force,2024-08-05T04:00:00,2024-08-05T04:00:00,IA2024-0605,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Taser
+720,Use of force,2024-08-05T04:00:00,2024-08-05T04:00:00,IA2024-0605,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Taser
+721,Use of force,2024-08-03T04:00:00,2024-08-03T04:00:00,IA2024-0593,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,0-17,2024,Taser
+722,Use of force,2024-08-03T04:00:00,2024-08-03T04:00:00,IA2024-0593,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,0-17,2024,Other
+723,Use of force,2024-07-31T04:00:00,2024-07-31T04:00:00,IA2024-0590,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Drugs,Complainant,Male,Black,26-35,2024,Physical Force
+724,Use of force,2024-08-23T04:00:00,2024-08-23T04:00:00,IA2024-0620,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,2024,Physical Force
+725,Use of force,2024-08-23T04:00:00,2024-08-23T04:00:00,IA2024-0620,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,2024,Physical Force
+726,Use of force,2024-08-18T04:00:00,2024-08-18T04:00:00,IA2024-0690,Completed,Partially Sustained,Yes,Stop Subject Flight,No,No,None detected,Complainant,Male,Black,0-17,2024,Taser
+727,Use of force,2024-08-15T04:00:00,2024-08-15T04:00:00,IA2024-0616,Completed,Exonerated,No,Facilitate Medical Treatment,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2024,Physical Force
+728,Use of force,2024-08-15T04:00:00,2024-08-15T04:00:00,IA2024-0616,Completed,Exonerated,No,Facilitate Medical Treatment,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2024,Physical Force
+729,Use of force,2024-08-15T04:00:00,2024-08-15T04:00:00,IA2024-0616,Completed,Exonerated,No,Facilitate Medical Treatment,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2024,Physical Force
+730,Use of force,2024-08-25T04:00:00,2024-08-25T04:00:00,IA2024-0621,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,White,36-45,2024,Taser
+731,Use of force,2024-08-15T04:00:00,2024-08-15T04:00:00,IA2024-0617,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,0-17,2024,Physical Force
+732,Use of force,2024-08-17T04:00:00,2024-08-17T04:00:00,IA2024-0618,Completed,Partially Sustained,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,36-45,2024,Taser
+733,Use of force,2024-08-31T04:00:00,2024-08-31T04:00:00,IA2024-0694,Completed,Exonerated,Yes,Defense of Another,Yes,No,Alcohol,Complainant,Male,Black,26-35,2024,Taser
+734,Use of force,2024-08-31T04:00:00,2024-08-31T04:00:00,IA2024-0694,Completed,Exonerated,Yes,Defense of Another,Yes,No,Alcohol,Complainant,Male,Black,26-35,2024,Taser
+735,Use of force,2024-08-18T04:00:00,2024-08-18T04:00:00,IA2024-0691,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Male,White,>55,2024,Taser
+736,Use of force,2024-08-18T04:00:00,2024-08-18T04:00:00,IA2024-0691,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Male,White,>55,2024,Physical Force
+737,Use of force,2024-08-18T04:00:00,2024-08-18T04:00:00,IA2024-0691,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Male,White,>55,2024,Physical Force
+738,Use of force,2024-08-28T04:00:00,2024-08-28T04:00:00,IA2024-0623,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,No Race Listed,26-35,2024,Physical Force
+739,Use of force,2024-08-28T04:00:00,2024-08-28T04:00:00,IA2024-0623,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,No Race Listed,26-35,2024,Physical Force
+740,Use of force,2024-09-14T04:00:00,2024-09-14T04:00:00,IA2024-0742,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,26-35,2024,Chemical Munitions
+741,Use of force,2024-08-25T04:00:00,2024-08-25T04:00:00,IA2024-0693,Completed,Partially Sustained,Yes,Stop Subject Flight,Yes,No,,Complainant,Male,White,36-45,2024,Taser
+742,Use of force,2024-08-20T04:00:00,2024-08-20T04:00:00,IA2024-0692,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,White,26-35,2024,Physical Force
+743,Use of force,2024-08-20T04:00:00,2024-08-20T04:00:00,IA2024-0692,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,White,26-35,2024,Physical Force
+744,Use of force,2024-09-08T04:00:00,2024-09-08T04:00:00,IA2024-0696,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,26-35,2024,Physical Force
+745,Use of force,2024-09-08T04:00:00,2024-09-08T04:00:00,IA2024-0696,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,26-35,2024,Taser
+746,Use of force,2024-09-08T04:00:00,2024-09-08T04:00:00,IA2024-0696,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,26-35,2024,Physical Force
+747,Use of force,2024-09-08T04:00:00,2024-09-08T04:00:00,IA2024-0696,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,26-35,2024,Physical Force
+748,Use of force,2024-09-08T04:00:00,2024-09-08T04:00:00,IA2024-0696,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,26-35,2024,Physical Force
+749,Use of force,2024-09-12T04:00:00,2024-09-12T04:00:00,IA2024-0807,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,0-17,2024,Physical Force
+750,Use of force,2024-09-12T04:00:00,2024-09-12T04:00:00,IA2024-0807,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,0-17,2024,Physical Force
+751,Use of force,2024-09-02T04:00:00,2024-09-02T04:00:00,IA2024-0695,Completed,Exonerated,Yes,Defense of Another,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Physical Force
+752,Use of force,2024-09-02T04:00:00,2024-09-02T04:00:00,IA2024-0695,Completed,Exonerated,Yes,Defense of Another,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Taser
+753,Use of force,2024-09-02T04:00:00,2024-09-02T04:00:00,IA2024-0695,Completed,Exonerated,Yes,Defense of Another,Yes,No,Unknown,Complainant,Male,Black,18-25,2024,Taser
+754,Use of force,2024-09-20T04:00:00,2024-09-20T04:00:00,IA2024-0808,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,White,18-25,2024,Physical Force
+755,Use of force,2024-09-23T04:00:00,2024-09-23T04:00:00,IA2024-0728,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol,Complainant,Male,Black,46-55,2024,Taser
+756,Use of force,2024-10-02T04:00:00,2024-10-02T04:00:00,IA2024-0701,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Physical Force
+757,Use of force,2024-10-02T04:00:00,2024-10-02T04:00:00,IA2024-0701,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Physical Force
+758,Use of force,2024-09-13T04:00:00,2024-09-13T04:00:00,IA2024-0727,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,White,0-17,2024,Physical Force
+759,Use of force,2024-09-19T04:00:00,2024-09-19T04:00:00,IA2024-0698,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol and unknown drugs,Complainant,Male,Black,46-55,2024,Other Less Lethal Munit
+760,Use of force,2024-10-06T04:00:00,2024-10-06T04:00:00,IA2024-0675,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,18-25,2024,Taser
+761,Use of force,2024-09-15T04:00:00,2024-09-15T04:00:00,IA2024-0697,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,36-45,2024,Physical Force
+762,Use of force,2024-09-15T04:00:00,2024-09-15T04:00:00,IA2024-0697,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,36-45,2024,Physical Force
+763,Use of force,2024-09-30T04:00:00,2024-09-30T04:00:00,IA2024-0700,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,26-35,2024,Physical Force
+764,Use of force,2024-09-30T04:00:00,2024-09-30T04:00:00,IA2024-0959,Completed,Exonerated,Yes,Affect Lawful Arrest,No,Yes,Unknown,Complainant,Male,White,26-35,2024,Taser
+765,Use of force,2024-10-13T04:00:00,2024-10-13T04:00:00,IA2024-0729,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,None detected,Complainant,Male,Black,0-17,2024,Taser
+766,Use of force,2024-10-05T04:00:00,2024-10-05T04:00:00,IA2024-0702,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Drugs,Complainant,Male,White,36-45,2024,Physical Force
+767,Use of force,2024-10-03T04:00:00,2024-10-03T04:00:00,IA2024-0758,Completed,Partially Sustained,No,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,26-35,2024,Taser
+768,Use of force,2024-10-03T04:00:00,2024-10-03T04:00:00,IA2024-0758,Completed,Partially Sustained,No,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,26-35,2024,Physical Force
+769,Use of force,2024-10-12T04:00:00,2024-10-12T04:00:00,IA2024-0703,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol,Complainant,Male,White,36-45,2024,Taser
+770,Use of force,2024-10-21T04:00:00,2024-10-21T04:00:00,IA2024-0810,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,18-25,2024,Physical Force
+771,Use of force,2024-10-23T04:00:00,2024-10-23T04:00:00,IA2024-0878,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,36-45,2024,Taser
+772,Use of force,2024-10-23T04:00:00,2024-10-23T04:00:00,IA2024-0704,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,None detected,Complainant,Male,Black,26-35,2024,Taser
+773,Use of force,2024-10-23T04:00:00,2024-10-23T04:00:00,IA2024-0704,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,None detected,Complainant,Male,Black,26-35,2024,Physical Force
+774,Use of force,2024-11-01T04:00:00,2024-11-01T04:00:00,IA2024-0850,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,0-17,2024,Physical Force
+775,Use of force,2024-11-03T04:00:00,2024-11-03T04:00:00,IA2024-0851,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol,Complainant,Male,Black,26-35,2024,Physical Force
+776,Use of force,2024-11-03T04:00:00,2024-11-03T04:00:00,IA2024-0851,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol,Complainant,Male,Black,26-35,2024,Taser
+777,Use of force,2024-10-23T04:00:00,2024-10-23T04:00:00,IA2024-0740,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,,Complainant,Male,Black,18-25,2024,Taser
+778,Use of force,2024-10-22T04:00:00,2024-10-22T04:00:00,IA2024-0743,Completed,Exonerated,Yes,Stop Self-Harming Behavior,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Pepper Spray
+779,Use of force,2024-11-09T05:00:00,2024-11-09T05:00:00,IA2024-0855,Completed,Exonerated,Yes,Defense of Self,Yes,No,Alcohol,Complainant,Male,Black,26-35,2024,Physical Force
+780,Use of force,2024-10-30T04:00:00,2024-10-30T04:00:00,IA2024-0881,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,Black,18-25,2024,Physical Force
+781,Use of force,2024-10-30T04:00:00,2024-10-30T04:00:00,IA2024-0881,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Male,Black,18-25,2024,Physical Force
+782,Use of force,2024-09-02T04:00:00,2024-09-02T04:00:00,IA2024-0956,Completed,Exonerated,Yes,Stop Subject Flight,No,No,Unknown,Complainant,Male,White,36-45,2024,Taser
+783,Use of force,2024-09-22T04:00:00,2024-09-22T04:00:00,IA2024-0958,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Taser
+784,Use of force,2024-11-11T05:00:00,2024-11-11T05:00:00,IA2024-0883,Completed,Partially Sustained,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Taser
+785,Use of force,2024-11-03T04:00:00,2024-11-03T04:00:00,IA2024-0852,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2024,Physical Force
+786,Use of force,2024-11-12T05:00:00,2024-11-12T05:00:00,IA2024-0832,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,26-35,2024,Pepper Spray
+787,Use of force,2024-11-07T05:00:00,2024-11-07T05:00:00,IA2024-0797,Completed,Exonerated,Yes,Defense of Another,No,No,None detected,Complainant,Female,Black,26-35,2024,Physical Force
+788,Use of force,2024-11-07T05:00:00,2024-11-08T05:00:00,IA2024-0824,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Unknown,Complainant,Male,Black,36-45,2024,Choked
+789,Use of force,2024-11-07T05:00:00,2024-11-08T05:00:00,IA2024-0824,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Unknown,Complainant,Male,Black,36-45,2024,Taser
+790,Use of force,2024-11-07T05:00:00,2024-11-08T05:00:00,IA2024-0824,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Unknown,Complainant,Male,Black,36-45,2024,Taser
+791,Use of force,2024-11-07T05:00:00,2024-11-08T05:00:00,IA2024-0824,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Unknown,Complainant,Male,Black,36-45,2024,Taser
+792,Use of force,2024-11-07T05:00:00,2024-11-08T05:00:00,IA2024-0824,Completed,Exonerated,Yes,Defense of Self,Yes,Yes,Unknown,Complainant,Male,Black,36-45,2024,Taser
+793,Use of force,2024-11-25T05:00:00,2024-11-25T05:00:00,IA2024-0860,Completed,Exonerated,Yes,Stop Subject Flight,No,No,None detected,Complainant,Male,Black,36-45,2024,Taser
+794,Use of force,2024-12-01T05:00:00,2024-12-01T05:00:00,IA2024-0864,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Physical Force
+795,Use of force,2024-12-01T05:00:00,2024-12-01T05:00:00,IA2024-0864,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Physical Force
+796,Use of force,2024-12-01T05:00:00,2024-12-01T05:00:00,IA2024-0864,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2024,Physical Force
+797,Use of force,2024-12-06T05:00:00,2024-12-17T05:00:00,IA2024-0804,Completed,Sustained,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,White,36-45,2024,Physical Force
+798,Use of force,2024-11-27T05:00:00,2024-11-27T05:00:00,IA2024-0862,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Female,White,46-55,2024,Physical Force
+799,Use of force,2024-11-30T05:00:00,2024-11-30T05:00:00,IA2024-0863,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Female,Black,36-45,2024,Physical Force
+800,Use of force,2024-11-30T05:00:00,2024-11-30T05:00:00,IA2024-0863,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Female,Black,36-45,2024,Other
+801,Use of force,2024-11-30T05:00:00,2024-11-30T05:00:00,IA2024-0863,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Female,Black,36-45,2024,Other
+802,Use of force,2024-11-30T05:00:00,2024-11-30T05:00:00,IA2024-0863,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Female,Black,36-45,2024,Other
+803,Use of force,2024-11-30T05:00:00,2024-11-30T05:00:00,IA2024-0863,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Female,Black,36-45,2024,Physical Force
+804,Use of force,2024-12-03T05:00:00,2024-12-03T05:00:00,IA2024-0935,Completed,Exonerated,No,Defense of Self,Yes,No,None detected,Complainant,Male,Black,0-17,2024,Physical Force
+805,Use of force,2024-12-14T05:00:00,2024-12-14T05:00:00,IA2024-0944,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,26-35,2024,Physical Force
+806,Use of force,2024-12-14T05:00:00,2024-12-14T05:00:00,IA2024-0952,Completed,Exonerated,Yes,Facilitate Medical Treatment,Yes,No,Mentally unstable,Complainant,Female,Black,18-25,2024,Physical Force
+807,Use of force,2024-12-14T05:00:00,2024-12-14T05:00:00,IA2024-0952,Completed,Exonerated,Yes,Facilitate Medical Treatment,Yes,No,Mentally unstable,Complainant,Female,Black,18-25,2024,Physical Force
+808,Use of force,2024-12-10T05:00:00,2024-12-10T05:00:00,IA2024-0876,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Male,Black,0-17,2024,Physical Force
+809,Use of force,2024-12-30T05:00:00,2024-12-30T05:00:00,IA2024-0941,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,White,26-35,2024,Physical Force
+810,Use of force,2024-12-30T05:00:00,2024-12-30T05:00:00,IA2024-0941,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,White,26-35,2024,Physical Force
+811,Use of force,2024-11-01T04:00:00,2024-11-12T05:00:00,IA2024-0884,Completed,Sustained,No,Defense of Self,No,No,Alcohol,Complainant,Male,Black,26-35,2024,Choked
+812,Use of force,2025-01-12T05:00:00,2025-01-13T05:00:00,IA2025-0032,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+813,Use of force,2025-01-26T05:00:00,2025-01-26T05:00:00,IA2025-0028,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Female,White,26-35,2025,Physical Force
+814,Use of force,2025-01-26T05:00:00,2025-01-26T05:00:00,IA2025-0028,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Mentally unstable,Complainant,Female,White,26-35,2025,Physical Force
+815,Use of force,2025-01-30T05:00:00,2025-01-30T05:00:00,IA2025-0117,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Taser
+816,Use of force,2025-01-30T05:00:00,2025-01-30T05:00:00,IA2025-0117,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Taser
+817,Use of force,2025-01-16T05:00:00,2025-01-16T05:00:00,IA2025-0011,Completed,Exonerated,No,Defense of Self,Yes,No,None detected,Complainant,Male,Black,>55,2025,Physical Force
+818,Use of force,2025-01-22T05:00:00,2025-01-22T05:00:00,IA2025-0035,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,0-17,2025,Physical Force
+819,Use of force,2025-01-22T05:00:00,2025-01-22T05:00:00,IA2025-0035,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,0-17,2025,Physical Force
+820,Use of force,2025-01-24T05:00:00,2025-01-24T05:00:00,IA2025-0036,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Taser
+821,Use of force,2025-01-19T05:00:00,2025-01-19T05:00:00,IA2025-0034,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,26-35,2025,Taser
+822,Use of force,2025-02-11T05:00:00,2025-02-11T05:00:00,IA2025-0119,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,36-45,2025,Taser
+823,Use of force,2025-02-03T05:00:00,2025-02-03T05:00:00,IA2025-0085,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,No Sex Listed,Black,18-25,2025,Taser
+824,Use of force,2025-02-06T05:00:00,2025-02-06T05:00:00,IA2025-0040,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,White,>55,2025,Taser
+825,Use of force,2025-02-07T05:00:00,2025-02-07T05:00:00,IA2025-0082,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,Unknown,Complainant,Male,White,36-45,2025,Taser
+826,Use of force,2025-02-07T05:00:00,2025-02-07T05:00:00,IA2025-0082,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,Unknown,Complainant,Male,White,36-45,2025,Taser
+827,Use of force,2025-02-07T05:00:00,2025-02-07T05:00:00,IA2025-0082,Completed,Exonerated,Yes,Stop Subject Flight,Yes,Yes,Unknown,Complainant,Male,White,36-45,2025,Taser
+828,Use of force,2025-02-18T05:00:00,2025-02-18T05:00:00,IA2025-0042,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,46-55,2025,Physical Force
+829,Use of force,2025-02-25T05:00:00,2025-02-25T05:00:00,IA2025-0081,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2025,Physical Force
+830,Use of force,2025-02-14T05:00:00,2025-02-14T05:00:00,IA2025-0200,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Hispanic,18-25,2025,Physical Force
+831,Use of force,2025-02-14T05:00:00,2025-02-14T05:00:00,IA2025-0200,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Hispanic,18-25,2025,Taser
+832,Use of force,2025-02-14T05:00:00,2025-02-14T05:00:00,IA2025-0200,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Hispanic,18-25,2025,Physical Force
+833,Use of force,2025-03-03T05:00:00,2025-03-03T05:00:00,IA2025-0137,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,36-45,2025,Physical Force
+834,Use of force,2025-03-03T05:00:00,2025-03-03T05:00:00,IA2025-0137,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,36-45,2025,Physical Force
+835,Use of force,2025-03-09T05:00:00,2025-03-09T05:00:00,IA2025-0120,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+836,Use of force,2025-03-16T04:00:00,2025-03-16T04:00:00,IA2025-0044,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,46-55,2025,Physical Force
+837,Use of force,2025-03-16T04:00:00,2025-03-16T04:00:00,IA2025-0044,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,46-55,2025,Physical Force
+838,Use of force,2024-12-09T05:00:00,2024-12-10T05:00:00,IA2025-0190,Completed,Partially Sustained,Yes,Defense of Self,Yes,No,Unknown,Complainant,Male,Black,0-17,2024,
+839,Use of force,2024-12-09T05:00:00,2024-12-10T05:00:00,IA2025-0190,Completed,Partially Sustained,Yes,Defense of Self,Yes,No,Unknown,Complainant,Male,Black,0-17,2024,Other
+840,Use of force,2025-03-08T05:00:00,2025-03-08T05:00:00,IA2025-0079,Completed,Exonerated,Yes,Stop Subject Flight,No,Yes,Unknown,Complainant,Male,Black,18-25,2025,Physical Force
+841,Use of force,2025-03-08T05:00:00,2025-03-08T05:00:00,IA2025-0079,Completed,Exonerated,Yes,Stop Subject Flight,No,Yes,Unknown,Complainant,Male,Black,18-25,2025,Taser
+842,Use of force,2025-03-08T05:00:00,2025-03-08T05:00:00,IA2025-0079,Completed,Exonerated,Yes,Stop Subject Flight,No,Yes,Unknown,Complainant,Male,Black,18-25,2025,Taser
+843,Use of force,2025-03-13T04:00:00,2025-03-13T04:00:00,IA2025-0256,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,2025,Canine
+844,Use of force,2025-03-12T04:00:00,2025-03-12T04:00:00,IA2025-0201,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2025,Taser
+845,Use of force,2025-03-15T04:00:00,2025-03-15T04:00:00,IA2025-0203,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,26-35,2025,Taser
+846,Use of force,2025-04-01T04:00:00,2025-04-01T04:00:00,IA2025-0214,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+847,Use of force,2025-04-01T04:00:00,2025-04-01T04:00:00,IA2025-0214,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Chemical Munitions
+848,Use of force,2025-04-01T04:00:00,2025-04-01T04:00:00,IA2025-0214,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+849,Use of force,2025-04-01T04:00:00,2025-04-01T04:00:00,IA2025-0214,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+850,Use of force,2025-03-26T04:00:00,2025-03-26T04:00:00,IA2025-0132,Completed,Exonerated,No,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,36-45,2025,Physical Force
+851,Use of force,2025-02-18T05:00:00,2025-02-18T05:00:00,IA2025-0185,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2025,Other
+852,Use of force,2025-02-18T05:00:00,2025-02-18T05:00:00,IA2025-0185,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2025,Physical Force
+853,Use of force,2025-03-11T04:00:00,2025-03-11T04:00:00,IA2025-0121,Completed,Not Sustained,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,26-35,2025,Physical Force
+854,Use of force,2025-03-21T04:00:00,2025-03-21T04:00:00,IA2025-0127,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,Black,26-35,2025,Taser
+855,Use of force,2025-03-13T04:00:00,2025-03-13T04:00:00,IA2025-0266,Completed,Exonerated,Yes,Defense of Another,Yes,No,Unknown,Complainant,Female,White,26-35,2025,Taser
+856,Use of force,2025-03-13T04:00:00,2025-03-13T04:00:00,IA2025-0266,Completed,Exonerated,Yes,Defense of Another,Yes,No,Unknown,Complainant,Female,White,26-35,2025,Taser
+857,Use of force,2025-03-29T04:00:00,2025-03-29T04:00:00,IA2025-0211,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,26-35,2025,Physical Force
+858,Use of force,2025-04-02T04:00:00,2025-04-02T04:00:00,IA2025-0216,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+859,Use of force,2025-04-02T04:00:00,2025-04-02T04:00:00,IA2025-0216,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+860,Use of force,2025-03-29T04:00:00,2025-03-29T04:00:00,IA2025-0212,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,Other,2025,Physical Force
+861,Use of force,2025-03-29T04:00:00,2025-03-29T04:00:00,IA2025-0212,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,Other,2025,Physical Force
+862,Use of force,2025-04-15T04:00:00,2025-04-15T04:00:00,IA2025-0228,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,36-45,2025,Taser
+863,Use of force,2025-04-20T04:00:00,2025-03-20T04:00:00,IA2025-0298,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,46-55,2025,Physical Force
+864,Use of force,2025-04-20T04:00:00,2025-03-20T04:00:00,IA2025-0298,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,46-55,2025,Physical Force
+865,Use of force,2025-04-02T04:00:00,2025-04-02T04:00:00,IA2025-0217,Completed,Exonerated,No,Defense of Self,Yes,No,None detected,Complainant,Male,Black,Other,2025,Physical Force
+866,Use of force,2025-04-04T04:00:00,2025-04-04T04:00:00,IA2025-0220,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Unknown,Complainant,Male,White,46-55,2025,Physical Force
+867,Use of force,2025-04-04T04:00:00,2025-04-04T04:00:00,IA2025-0220,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Unknown,Complainant,Male,White,46-55,2025,Physical Force
+868,Use of force,2025-04-04T04:00:00,2025-04-04T04:00:00,IA2025-0220,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Unknown,Complainant,Male,White,46-55,2025,Physical Force
+869,Use of force,2025-04-06T04:00:00,2025-04-06T04:00:00,IA2025-0222,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+870,Use of force,2025-04-06T04:00:00,2025-04-06T04:00:00,IA2025-0398,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Black,0-17,2025,Physical Force
+871,Use of force,2025-04-06T04:00:00,2025-04-06T04:00:00,IA2025-0398,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Black,0-17,2025,Physical Force
+872,Use of force,2025-04-17T04:00:00,2025-04-17T04:00:00,IA2025-0231,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,Other,2025,Physical Force
+873,Use of force,2025-04-17T04:00:00,2025-04-17T04:00:00,IA2025-0231,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,Other,2025,Physical Force
+874,Use of force,2025-04-29T04:00:00,2025-04-29T04:00:00,IA2025-0243,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Taser
+875,Use of force,2025-04-27T04:00:00,2025-04-26T04:00:00,IA2025-0241,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,46-55,2025,Taser
+876,Use of force,2025-05-04T04:00:00,2025-05-04T04:00:00,IA2025-0247,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,46-55,2025,Physical Force
+877,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0268,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Pepper Spray
+878,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0268,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Pepper Spray
+879,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0268,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Pepper Spray
+880,Use of force,2025-05-03T04:00:00,2025-05-03T04:00:00,IA2025-0260,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Unknown,Complainant,Male,Black,18-25,2025,Physical Force
+881,Use of force,2025-05-03T04:00:00,2025-05-03T04:00:00,IA2025-0260,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Unknown,Complainant,Male,Black,18-25,2025,Physical Force
+882,Use of force,2025-03-08T05:00:00,2025-03-08T05:00:00,IA2025-0196,Completed,Partially Sustained,No,Maintenance of Order,No,No,Alcohol,Complainant,Male,White,Other,2025,Other Less Lethal Munit
+883,Use of force,2025-03-08T05:00:00,2025-03-08T05:00:00,IA2025-0196,Completed,Partially Sustained,No,Maintenance of Order,No,No,Alcohol,Complainant,Male,White,Other,2025,Chemical Munitions
+884,Use of force,2025-03-08T05:00:00,2025-03-08T05:00:00,IA2025-0196,Completed,Partially Sustained,No,Maintenance of Order,No,No,Alcohol,Complainant,Male,White,Other,2025,Other Less Lethal Munit
+885,Use of force,2025-03-08T05:00:00,2025-03-08T05:00:00,IA2025-0196,Completed,Partially Sustained,No,Maintenance of Order,No,No,Alcohol,Complainant,Male,White,Other,2025,Other Less Lethal Munit
+886,Use of force,2025-03-08T05:00:00,2025-03-08T05:00:00,IA2025-0196,Completed,Partially Sustained,No,Maintenance of Order,No,No,Alcohol,Complainant,Male,White,Other,2025,Other Less Lethal Munit
+887,Use of force,2025-03-08T05:00:00,2025-03-08T05:00:00,IA2025-0196,Completed,Partially Sustained,No,Maintenance of Order,No,No,Alcohol,Complainant,Male,White,Other,2025,Other Less Lethal Munit
+888,Use of force,2025-03-08T05:00:00,2025-03-08T05:00:00,IA2025-0196,Completed,Partially Sustained,No,Maintenance of Order,No,No,Alcohol,Complainant,Male,White,Other,2025,Chemical Munitions
+889,Use of force,2025-05-02T04:00:00,2025-05-02T04:00:00,IA2025-0244,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol and unknown drugs,Complainant,Male,White,18-25,2025,Physical Force
+890,Use of force,2025-05-19T04:00:00,2025-05-19T04:00:00,IA2025-0287,Completed,Exonerated,Yes,Defense of Another,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Chemical Munitions
+891,Use of force,2025-05-10T04:00:00,2025-05-10T04:00:00,IA2025-0261,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Female,Black,26-35,2025,Taser
+892,Use of force,2025-05-25T04:00:00,2025-05-25T04:00:00,IA2025-0400,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Hispanic,26-35,2025,Physical Force
+893,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0302,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Pepper Spray
+894,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0302,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Pepper Spray
+895,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0302,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Pepper Spray
+896,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0303,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Pepper Spray
+897,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0303,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Pepper Spray
+898,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0303,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Pepper Spray
+899,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0269,Completed,Exonerated,No,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Pepper Spray
+900,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0269,Completed,Exonerated,No,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Pepper Spray
+901,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0269,Completed,Exonerated,No,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Pepper Spray
+902,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0270,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Female,Black,0-17,2025,Pepper Spray
+903,Use of force,2025-05-15T04:00:00,2025-05-15T04:00:00,IA2025-0271,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Taser
+904,Use of force,2025-05-19T04:00:00,2025-05-19T04:00:00,IA2025-0288,Completed,Exonerated,No,Defense of Another,No,No,,Complainant,Male,Black,0-17,2025,Chemical Munitions
+905,Use of force,2025-05-25T04:00:00,2025-05-25T04:00:00,IA2025-0399,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,26-35,2025,Physical Force
+906,Use of force,2025-05-25T04:00:00,2025-05-25T04:00:00,IA2025-0399,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,26-35,2025,Physical Force
+907,Use of force,2025-05-17T04:00:00,2025-05-17T04:00:00,IA2025-0286,Completed,Exonerated,No,Stop Subject Flight,Yes,No,Unknown,Complainant,Female,Black,18-25,2025,Physical Force
+908,Use of force,2025-05-17T04:00:00,2025-05-17T04:00:00,IA2025-0286,Completed,Exonerated,No,Stop Subject Flight,Yes,No,Unknown,Complainant,Female,Black,18-25,2025,Physical Force
+909,Use of force,2025-06-01T04:00:00,2025-06-01T04:00:00,IA2025-0305,Completed,Exonerated,No,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,36-45,2025,Taser
+910,Use of force,2025-06-06T04:00:00,2025-06-06T04:00:00,IA2025-0317,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,36-45,2025,Taser
+911,Use of force,2025-06-06T04:00:00,2025-06-06T04:00:00,IA2025-0317,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,36-45,2025,Physical Force
+912,Use of force,2025-06-07T04:00:00,2025-06-07T04:00:00,IA2025-0412,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,36-45,2025,Taser
+913,Use of force,2025-05-31T04:00:00,2025-05-31T04:00:00,IA2025-0408,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Unknown,Complainant,Female,Hispanic,18-25,2025,Physical Force
+914,Use of force,2025-05-05T04:00:00,2025-05-05T04:00:00,IA2025-0284,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,18-25,2025,Physical Force
+915,Use of force,2025-06-06T04:00:00,2025-06-06T04:00:00,IA2025-0411,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,Unknown,Complainant,Female,Black,46-55,2025,Physical Force
+916,Use of force,2025-06-06T04:00:00,2025-06-06T04:00:00,IA2025-0411,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,Unknown,Complainant,Female,Black,46-55,2025,
+917,Use of force,2025-06-12T04:00:00,2025-06-12T04:00:00,IA2025-0404,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,Black,26-35,2025,
+918,Use of force,2025-06-25T04:00:00,2025-06-25T04:00:00,IA2025-0415,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2025,Physical Force
+919,Use of force,2025-06-25T04:00:00,2025-06-25T04:00:00,IA2025-0415,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2025,Physical Force
+920,Use of force,2025-06-25T04:00:00,2025-06-25T04:00:00,IA2025-0415,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2025,Physical Force
+921,Use of force,2025-06-24T04:00:00,2025-06-24T04:00:00,IA2025-0414,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,2025,Physical Force
+922,Use of force,2025-06-22T04:00:00,2025-06-22T04:00:00,IA2025-0403,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2025,Physical Force
+923,Use of force,2025-06-22T04:00:00,2025-06-22T04:00:00,IA2025-0403,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,26-35,2025,Taser
+924,Use of force,2025-06-27T04:00:00,2025-06-27T04:00:00,IA2025-0296,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Hispanic,36-45,2025,Physical Force
+925,Use of force,2025-06-27T04:00:00,2025-06-27T04:00:00,IA2025-0296,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Hispanic,36-45,2025,Physical Force
+926,Use of force,2025-06-29T04:00:00,2025-06-29T04:00:00,IA2025-0424,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+927,Use of force,2025-07-06T04:00:00,2025-07-06T04:00:00,IA2025-0431,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,White,46-55,2025,Physical Force
+928,Use of force,2025-07-06T04:00:00,2025-07-06T04:00:00,IA2025-0431,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,White,46-55,2025,Physical Force
+929,Use of force,2025-07-06T04:00:00,2025-07-06T04:00:00,IA2025-0431,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,White,46-55,2025,Taser
+930,Use of force,2025-06-26T04:00:00,2025-06-26T04:00:00,IA2025-0418,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Black,36-45,2025,Chemical Munitions
+931,Use of force,2025-06-23T04:00:00,2025-06-23T04:00:00,IA2025-0407,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,36-45,2025,Taser
+932,Use of force,2025-06-23T04:00:00,2025-06-23T04:00:00,IA2025-0407,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,36-45,2025,Physical Force
+933,Use of force,2025-06-23T04:00:00,2025-06-23T04:00:00,IA2025-0407,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,36-45,2025,Physical Force
+934,Use of force,2025-06-23T04:00:00,2025-06-23T04:00:00,IA2025-0407,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,36-45,2025,Taser
+935,Use of force,2025-07-04T04:00:00,2025-07-04T04:00:00,IA2025-0429,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2025,Other
+936,Use of force,2025-07-04T04:00:00,2025-07-04T04:00:00,IA2025-0429,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2025,Physical Force
+937,Use of force,2025-07-04T04:00:00,2025-07-04T04:00:00,IA2025-0429,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2025,Other
+938,Use of force,2025-07-04T04:00:00,2025-07-04T04:00:00,IA2025-0429,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2025,Physical Force
+939,Use of force,2025-07-04T04:00:00,2025-07-04T04:00:00,IA2025-0429,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2025,Physical Force
+940,Use of force,2025-06-27T04:00:00,2025-06-27T04:00:00,IA2025-0420,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,26-35,2025,Physical Force
+941,Firearm discharge,2024-08-23T04:00:00,2024-08-23T04:00:00,IA2025-0394,Completed,Exonerated,Yes,,No,No,Unknown,Complainant,Male,Black,46-55,2024,Firearm
+942,Firearm discharge,2024-08-23T04:00:00,2024-08-23T04:00:00,IA2025-0394,Completed,Exonerated,Yes,,No,No,Unknown,Complainant,Male,Black,46-55,2024,Firearm
+943,Use of force,2025-06-28T04:00:00,2025-06-28T04:00:00,IA2025-0423,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,,Complainant,Male,Black,18-25,2025,Physical Force
+944,Use of force,2025-06-28T04:00:00,2025-06-28T04:00:00,IA2025-0423,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,,Complainant,Male,Black,18-25,2025,Chemical Munitions
+945,Use of force,2025-06-28T04:00:00,2025-06-28T04:00:00,IA2025-0423,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,,Complainant,Male,Black,18-25,2025,Chemical Munitions
+946,Use of force,2025-06-28T04:00:00,2025-06-28T04:00:00,IA2025-0423,Completed,Exonerated,Yes,Maintenance of Order,Yes,No,,Complainant,Male,Black,18-25,2025,Chemical Munitions
+947,Use of force,,2025-07-09T04:00:00,IA2025-0437,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Drugs,Complainant,Male,White,26-35,,Taser
+948,Use of force,,2025-07-09T04:00:00,IA2025-0437,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Drugs,Complainant,Male,White,26-35,,Physical Force
+949,Use of force,2025-07-11T04:00:00,2025-07-11T04:00:00,IA2025-0438,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,26-35,2025,Physical Force
+950,Use of force,2025-07-12T04:00:00,2025-07-12T04:00:00,IA2025-0443,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,46-55,2025,Physical Force
+951,Use of force,2025-07-12T04:00:00,2025-07-12T04:00:00,IA2025-0443,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,46-55,2025,Physical Force
+952,Use of force,2025-07-08T04:00:00,2025-07-08T04:00:00,IA2025-0436,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,46-55,2025,Physical Force
+953,Use of force,2025-07-08T04:00:00,2025-07-08T04:00:00,IA2025-0436,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,46-55,2025,Physical Force
+954,Use of force,2025-07-08T04:00:00,2025-07-08T04:00:00,IA2025-0436,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,46-55,2025,Physical Force
+955,Use of force,2025-07-08T04:00:00,2025-07-08T04:00:00,IA2025-0436,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,46-55,2025,Pepper Spray
+956,Use of force,2025-06-01T04:00:00,2025-06-01T04:00:00,IA2025-0409,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol and unknown drugs,Complainant,Male,Hispanic,26-35,2025,Physical Force
+957,Use of force,2025-06-01T04:00:00,2025-06-01T04:00:00,IA2025-0409,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol and unknown drugs,Complainant,Male,Hispanic,26-35,2025,Physical Force
+958,Use of force,2025-06-01T04:00:00,2025-06-01T04:00:00,IA2025-0409,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol and unknown drugs,Complainant,Male,Hispanic,26-35,2025,Taser
+959,Use of force,2025-06-01T04:00:00,2025-06-01T04:00:00,IA2025-0409,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol and unknown drugs,Complainant,Male,Hispanic,26-35,2025,Physical Force
+960,Use of force,2025-06-01T04:00:00,2025-06-01T04:00:00,IA2025-0409,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol and unknown drugs,Complainant,Male,Hispanic,26-35,2025,Physical Force
+961,Use of force,2025-07-13T04:00:00,2025-07-13T04:00:00,IA2025-0445,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+962,Use of force,2025-07-13T04:00:00,2025-07-13T04:00:00,IA2025-0445,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+963,Use of force,2025-07-13T04:00:00,2025-07-13T04:00:00,IA2025-0445,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+964,Use of force,2025-07-19T04:00:00,2025-07-19T04:00:00,IA2025-0449,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Male,Black,36-45,2025,Physical Force
+965,Use of force,2025-07-19T04:00:00,2025-07-19T04:00:00,IA2025-0449,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol,Complainant,Male,Black,36-45,2025,Physical Force
+966,Use of force,2025-07-26T04:00:00,2025-07-26T04:00:00,IA2025-0461,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,White,18-25,2025,Physical Force
+967,Use of force,2025-07-20T04:00:00,2025-07-20T04:00:00,IA2025-0450,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,26-35,2025,Physical Force
+968,Use of force,2025-07-19T04:00:00,2025-07-19T04:00:00,IA2025-0393,Completed,Partially Sustained,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,Black,0-17,2025,Taser
+969,Use of force,2025-07-20T04:00:00,2025-07-20T04:00:00,IA2025-0452,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+970,Use of force,2025-07-20T04:00:00,2025-07-20T04:00:00,IA2025-0452,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+971,Use of force,2025-07-20T04:00:00,2025-07-20T04:00:00,IA2025-0452,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+972,Use of force,2025-07-20T04:00:00,2025-07-20T04:00:00,IA2025-0453,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+973,Use of force,2025-07-20T04:00:00,2025-07-20T04:00:00,IA2025-0454,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,36-45,2025,Physical Force
+974,Use of force,2025-07-20T04:00:00,2025-07-20T04:00:00,IA2025-0454,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,36-45,2025,Physical Force
+975,Use of force,2025-07-20T04:00:00,2025-07-20T04:00:00,IA2025-0455,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown Drugs,Complainant,Male,Black,26-35,2025,Physical Force
+976,Use of force,2025-07-20T04:00:00,2025-07-20T04:00:00,IA2025-0455,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown Drugs,Complainant,Male,Black,26-35,2025,Physical Force
+977,Use of force,2025-07-20T04:00:00,2025-07-20T04:00:00,IA2025-0455,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown Drugs,Complainant,Male,Black,26-35,2025,Physical Force
+978,Use of force,2025-07-20T04:00:00,2025-07-20T04:00:00,IA2025-0455,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown Drugs,Complainant,Male,Black,26-35,2025,Physical Force
+979,Use of force,2025-08-01T04:00:00,2025-08-01T04:00:00,IA2025-0474,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,White,26-35,2025,Physical Force
+980,Use of force,2025-08-01T04:00:00,2025-08-01T04:00:00,IA2025-0474,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,White,26-35,2025,Physical Force
+981,Use of force,2025-08-01T04:00:00,2025-08-01T04:00:00,IA2025-0474,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,White,26-35,2025,Physical Force
+982,Use of force,2025-08-08T04:00:00,2025-08-08T04:00:00,IA2025-0334,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,0-17,2025,Physical Force
+983,Use of force,2025-08-08T04:00:00,2025-08-08T04:00:00,IA2025-0334,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,0-17,2025,Physical Force
+984,Use of force,2025-08-08T04:00:00,2025-08-08T04:00:00,IA2025-0334,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,0-17,2025,Physical Force
+985,Use of force,2025-08-10T04:00:00,2025-08-10T04:00:00,IA2025-0479,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Taser
+986,Use of force,2025-07-24T04:00:00,2025-07-24T04:00:00,IA2025-0510,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2025,Taser
+987,Use of force,2025-07-24T04:00:00,2025-07-24T04:00:00,IA2025-0510,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2025,Impact Weapon
+988,Use of force,2025-08-07T04:00:00,2025-08-07T04:00:00,IA2025-0477,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,36-45,2025,Taser
+989,Use of force,2025-07-17T04:00:00,2025-07-17T04:00:00,IA2025-0507,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+990,Use of force,2025-07-17T04:00:00,2025-07-17T04:00:00,IA2025-0507,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+991,Use of force,2025-07-17T04:00:00,2025-07-17T04:00:00,IA2025-0507,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+992,Use of force,2025-07-17T04:00:00,2025-07-17T04:00:00,IA2025-0507,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+993,Use of force,2025-07-17T04:00:00,2025-07-17T04:00:00,IA2025-0507,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+994,Use of force,2025-08-03T04:00:00,2025-08-03T04:00:00,IA2025-0462,Completed,Exonerated,No,Facilitate Medical Treatment,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2025,Physical Force
+995,Use of force,2025-08-03T04:00:00,2025-08-03T04:00:00,IA2025-0462,Completed,Exonerated,No,Facilitate Medical Treatment,Yes,No,Mentally unstable,Complainant,Male,White,36-45,2025,
+996,Use of force,2025-08-05T04:00:00,2025-08-05T04:00:00,IA2025-0468,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,White,36-45,2025,Physical Force
+997,Use of force,2025-08-06T04:00:00,2025-08-06T04:00:00,IA2025-0475,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown Drugs,Complainant,Male,White,46-55,2025,Physical Force
+998,Use of force,2025-08-18T04:00:00,2025-08-18T04:00:00,IA2025-0518,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Mentally unstable,Complainant,Male,Black,26-35,2025,Physical Force
+999,Use of force,2025-08-18T04:00:00,2025-08-18T04:00:00,IA2025-0518,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Mentally unstable,Complainant,Male,Black,26-35,2025,Physical Force
+1000,Use of force,2025-08-24T04:00:00,2025-08-24T04:00:00,IA2025-0533,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Taser
+1001,Use of force,2025-08-28T04:00:00,2025-08-28T04:00:00,IA2025-0630,Completed,Partially Sustained,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Taser
+1002,Use of force,2025-08-28T04:00:00,2025-08-28T04:00:00,IA2025-0543,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,White,>55,2025,Physical Force
+1003,Use of force,2025-08-29T04:00:00,2025-08-29T04:00:00,IA2025-0589,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,26-35,2025,Taser
+1004,Use of force,2025-08-09T04:00:00,2025-08-09T04:00:00,IA2025-0488,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,Other,2025,Physical Force
+1005,Use of force,2025-09-01T04:00:00,2025-09-01T04:00:00,IA2025-0549,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,0-17,2025,Taser
+1006,Use of force,2025-09-05T04:00:00,2025-09-05T04:00:00,IA2025-0561,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,None detected,Complainant,Male,White,36-45,2025,Taser
+1007,Use of force,2025-08-26T04:00:00,2025-08-26T04:00:00,IA2025-0541,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,White,26-35,2025,Taser
+1008,Use of force,2025-08-31T04:00:00,2025-08-31T04:00:00,IA2025-0548,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Hispanic,26-35,2025,Physical Force
+1009,Use of force,2025-08-31T04:00:00,2025-08-31T04:00:00,IA2025-0548,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Hispanic,26-35,2025,Physical Force
+1010,Use of force,2025-08-27T04:00:00,2025-08-27T04:00:00,IA2025-0542,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,36-45,2025,Taser
+1011,Use of force,2025-08-20T04:00:00,2025-08-20T04:00:00,IA2025-0584,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol and unknown drugs,Complainant,Male,White,Other,2025,Physical Force
+1012,Use of force,2025-08-14T04:00:00,2025-08-18T04:00:00,IA2025-0519,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,Other,2025,Physical Force
+1013,Use of force,2025-08-14T04:00:00,2025-08-18T04:00:00,IA2025-0519,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,Other,2025,Physical Force
+1014,Use of force,2025-08-14T04:00:00,2025-08-18T04:00:00,IA2025-0519,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,Other,2025,Physical Force
+1015,Use of force,2025-08-14T04:00:00,2025-08-18T04:00:00,IA2025-0519,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,Other,2025,Physical Force
+1016,Use of force,2025-08-14T04:00:00,2025-08-18T04:00:00,IA2025-0519,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,Other,2025,Physical Force
+1017,Use of force,2025-08-14T04:00:00,2025-08-18T04:00:00,IA2025-0519,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Female,Black,Other,2025,Physical Force
+1018,Use of force,2025-09-06T04:00:00,2025-09-06T04:00:00,IA2025-0537,Completed,Partially Sustained,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+1019,Use of force,2025-09-13T04:00:00,2025-09-13T04:00:00,IA2025-0565,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,36-45,2025,Taser
+1020,Use of force,2025-09-13T04:00:00,2025-09-13T04:00:00,IA2025-0568,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Black,18-25,2025,Taser
+1021,Use of force,2025-08-29T04:00:00,2025-08-29T04:00:00,IA2025-0544,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol and unknown drugs,Complainant,Male,Black,Other,2025,Physical Force
+1022,Use of force,2025-08-29T04:00:00,2025-08-29T04:00:00,IA2025-0544,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol and unknown drugs,Complainant,Male,Black,Other,2025,Physical Force
+1023,Use of force,2025-08-29T04:00:00,2025-08-29T04:00:00,IA2025-0544,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,Alcohol and unknown drugs,Complainant,Male,Black,Other,2025,Physical Force
+1024,Use of force,2025-09-10T04:00:00,2025-09-10T04:00:00,IA2025-0554,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Alcohol and unknown drugs,Complainant,Male,White,36-45,2025,Taser
+1025,Use of force,2025-09-15T04:00:00,2025-09-15T04:00:00,IA2025-0571,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Unknown,Complainant,Male,Black,36-45,2025,Taser
+1026,Use of force,2025-09-29T04:00:00,2025-09-29T04:00:00,IA2025-0594,Completed,Exonerated,No,Stop Subject Flight,Yes,Yes,Unknown Drugs,Complainant,Male,Black,0-17,2025,Physical Force
+1027,Use of force,2025-09-29T04:00:00,2025-09-29T04:00:00,IA2025-0594,Completed,Exonerated,No,Stop Subject Flight,Yes,Yes,Unknown Drugs,Complainant,Male,Black,0-17,2025,Physical Force
+1028,Use of force,2025-09-29T04:00:00,2025-09-29T04:00:00,IA2025-0594,Completed,Exonerated,No,Stop Subject Flight,Yes,Yes,Unknown Drugs,Complainant,Male,Black,0-17,2025,Physical Force
+1029,Use of force,2025-09-29T04:00:00,2025-09-29T04:00:00,IA2025-0594,Completed,Exonerated,No,Stop Subject Flight,Yes,Yes,Unknown Drugs,Complainant,Male,Black,0-17,2025,Physical Force
+1030,Use of force,2025-09-20T04:00:00,2025-09-20T04:00:00,IA2025-0569,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+1031,Use of force,2025-09-20T04:00:00,2025-09-20T04:00:00,IA2025-0569,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+1032,Use of force,2025-09-20T04:00:00,2025-09-20T04:00:00,IA2025-0569,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+1033,Use of force,2025-09-16T04:00:00,2025-09-16T04:00:00,IA2025-0570,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Black,26-35,2025,Physical Force
+1034,Use of force,2025-09-16T04:00:00,2025-09-16T04:00:00,IA2025-0570,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Unknown,Complainant,Male,Black,26-35,2025,Physical Force
+1035,Use of force,2025-09-28T04:00:00,2025-09-28T04:00:00,IA2025-0573,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+1036,Use of force,2025-09-28T04:00:00,2025-09-28T04:00:00,IA2025-0573,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+1037,Use of force,2025-09-22T04:00:00,2025-09-22T04:00:00,IA2025-0636,Completed,Exonerated,No,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Taser
+1038,Use of force,2025-10-03T04:00:00,2025-10-03T04:00:00,IA2025-0596,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,46-55,2025,Physical Force
+1039,Use of force,2025-10-03T04:00:00,2025-10-03T04:00:00,IA2025-0596,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,White,46-55,2025,Physical Force
+1040,Use of force,2025-10-02T04:00:00,2025-10-02T04:00:00,IA2025-0602,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,Other,2025,Taser
+1041,Use of force,2025-10-13T04:00:00,2025-10-13T04:00:00,IA2025-0546,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,18-25,2025,Physical Force
+1042,Use of force,2025-09-29T04:00:00,2025-09-29T04:00:00,IA2025-0656,Completed,Exonerated,No,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Taser
+1043,Use of force,2025-09-29T04:00:00,2025-09-29T04:00:00,IA2025-0656,Completed,Exonerated,No,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Taser
+1044,Use of force,2025-10-02T04:00:00,2025-10-02T04:00:00,IA2025-0603,Completed,Exonerated,Yes,Facilitate Medical Treatment,Yes,No,Drugs,Complainant,Male,White,36-45,2025,Other
+1045,Use of force,2025-10-17T04:00:00,2025-10-17T04:00:00,IA2025-0644,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,>55,2025,Physical Force
+1046,Use of force,2025-10-15T04:00:00,2025-10-15T04:00:00,IA2025-0691,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,Other,2025,Taser
+1047,Use of force,2025-10-15T04:00:00,2025-10-15T04:00:00,IA2025-0692,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Female,Black,>55,2025,Physical Force
+1048,Use of force,2025-10-15T04:00:00,2025-10-15T04:00:00,IA2025-0692,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Female,Black,>55,2025,Physical Force
+1049,Use of force,2025-10-15T04:00:00,2025-10-15T04:00:00,IA2025-0692,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Female,Black,>55,2025,Physical Force
+1050,Use of force,2025-10-15T04:00:00,2025-10-15T04:00:00,IA2025-0692,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Female,Black,>55,2025,Physical Force
+1051,Use of force,2025-10-15T04:00:00,2025-10-15T04:00:00,IA2025-0692,Completed,Exonerated,No,Maintenance of Order,Yes,No,Alcohol,Complainant,Female,Black,>55,2025,Physical Force
+1052,Use of force,2025-10-24T04:00:00,2025-10-24T04:00:00,IA2025-0586,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown Drugs,Complainant,Male,White,36-45,2025,Physical Force
+1053,Use of force,2025-10-24T04:00:00,2025-10-24T04:00:00,IA2025-0586,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown Drugs,Complainant,Male,White,36-45,2025,Taser
+1054,Use of force,2025-10-27T04:00:00,2025-10-27T04:00:00,IA2025-0649,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+1055,Use of force,2025-10-19T04:00:00,2025-10-19T04:00:00,IA2025-0609,Completed,Exonerated,Yes,Defense of Another,No,Yes,Drugs,Complainant,Male,White,36-45,2025,Taser
+1056,Use of force,2025-10-19T04:00:00,2025-10-19T04:00:00,IA2025-0609,Completed,Exonerated,Yes,Defense of Another,No,Yes,Drugs,Complainant,Male,White,36-45,2025,Taser
+1057,Use of force,2025-10-19T04:00:00,2025-10-19T04:00:00,IA2025-0609,Completed,Exonerated,Yes,Defense of Another,No,Yes,Drugs,Complainant,Male,White,36-45,2025,Physical Force
+1058,Use of force,2025-10-22T04:00:00,2025-10-22T04:00:00,IA2025-0648,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,36-45,2025,Taser
+1059,Use of force,2025-11-02T04:00:00,2025-11-02T04:00:00,IA2025-0693,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol and unknown drugs,Complainant,Male,Black,18-25,2025,Taser
+1060,Use of force,2025-09-30T04:00:00,2025-09-30T04:00:00,IA2025-0646,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Female,Black,18-25,2025,Physical Force
+1061,Use of force,2025-10-25T04:00:00,2025-10-25T04:00:00,IA2025-0670,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,26-35,2025,Taser
+1062,Use of force,2025-10-25T04:00:00,2025-10-25T04:00:00,IA2025-0670,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,26-35,2025,Physical Force
+1063,Use of force,2025-10-25T04:00:00,2025-10-25T04:00:00,IA2025-0670,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,26-35,2025,Physical Force
+1064,Use of force,2025-10-25T04:00:00,2025-10-25T04:00:00,IA2025-0670,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,26-35,2025,Physical Force
+1065,Use of force,2025-11-08T05:00:00,2025-11-08T05:00:00,IA2025-0707,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,26-35,2025,Taser
+1066,Use of force,2025-11-02T04:00:00,2025-11-10T05:00:00,IA2025-0666,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,0-17,2025,Physical Force
+1067,Use of force,2025-11-02T04:00:00,2025-11-10T05:00:00,IA2025-0666,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Mentally unstable,Complainant,Male,Black,0-17,2025,Physical Force
+1068,Use of force,2025-11-10T05:00:00,2025-11-10T05:00:00,IA2025-0715,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,None detected,Complainant,Male,Black,26-35,2025,Physical Force
+1069,Use of force,2025-11-05T05:00:00,2025-11-05T05:00:00,IA2025-0654,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,White,Other,2025,Physical Force
+1070,Use of force,2025-10-31T04:00:00,2025-10-31T04:00:00,IA2025-0721,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Mentally unstable,Complainant,Male,Black,0-17,2025,Taser
+1071,Use of force,2025-10-31T04:00:00,2025-10-31T04:00:00,IA2025-0721,Completed,Exonerated,Yes,Stop Subject Flight,Yes,No,Mentally unstable,Complainant,Male,Black,0-17,2025,Taser
+1072,Use of force,2025-11-09T05:00:00,2025-11-09T05:00:00,IA2025-0750,Completed,Exonerated,Yes,Affect Lawful Arrest,No,Yes,Alcohol,Complainant,Female,Black,18-25,2025,Physical Force
+1073,Use of force,2025-11-09T05:00:00,2025-11-09T05:00:00,IA2025-0750,Completed,Exonerated,Yes,Affect Lawful Arrest,No,Yes,Alcohol,Complainant,Female,Black,18-25,2025,Taser
+1074,Use of force,2025-11-22T05:00:00,2025-11-22T05:00:00,IA2025-0737,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+1075,Use of force,2025-11-12T05:00:00,2025-11-12T05:00:00,IA2025-0717,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Canine
+1076,Use of force,2025-10-13T04:00:00,2025-10-13T04:00:00,IA2025-0701,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,18-25,2025,Physical Force
+1077,Use of force,2025-10-13T04:00:00,2025-10-13T04:00:00,IA2025-0701,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Male,Black,18-25,2025,Taser
+1078,Use of force,2025-11-16T05:00:00,2025-11-16T05:00:00,IA2025-0751,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Taser
+1079,Use of force,2025-12-02T05:00:00,2025-12-02T05:00:00,IA2025-0700,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Drugs,Complainant,Male,White,46-55,2025,Physical Force
+1080,Use of force,2025-12-04T05:00:00,2025-12-04T05:00:00,IA2025-0722,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,0-17,2025,Physical Force
+1081,Use of force,2025-11-20T05:00:00,2025-11-20T05:00:00,IA2025-0730,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Female,Black,26-35,2025,Physical Force
+1082,Use of force,2025-11-20T05:00:00,2025-11-20T05:00:00,IA2025-0730,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Female,Black,26-35,2025,Physical Force
+1083,Use of force,2025-11-20T05:00:00,2025-11-20T05:00:00,IA2025-0730,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,Yes,None detected,Complainant,Female,Black,26-35,2025,Physical Force
+1084,Use of force,2025-11-29T05:00:00,2025-11-29T05:00:00,IA2025-0742,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Hispanic,36-45,2025,Physical Force
+1085,Use of force,2025-11-29T05:00:00,2025-11-29T05:00:00,IA2025-0742,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Hispanic,36-45,2025,Physical Force
+1086,Use of force,2025-11-29T05:00:00,2025-11-29T05:00:00,IA2025-0742,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Hispanic,36-45,2025,Physical Force
+1087,Use of force,2025-11-20T05:00:00,2025-11-20T05:00:00,IA2025-0757,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Taser
+1088,Use of force,2025-11-20T05:00:00,2025-11-20T05:00:00,IA2025-0757,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+1089,Use of force,2025-11-20T05:00:00,2025-11-20T05:00:00,IA2025-0757,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Taser
+1090,Use of force,2025-12-01T05:00:00,2025-12-01T05:00:00,IA2025-0752,Completed,Exonerated,Yes,Stop Subject Flight,No,No,None detected,Complainant,Male,Black,0-17,2025,Taser
+1091,Use of force,2025-12-01T05:00:00,2025-12-01T05:00:00,IA2025-0753,Completed,Exonerated,Yes,Affect Lawful Arrest,No,Yes,Mentally unstable,Complainant,Male,Black,26-35,2025,Physical Force
+1092,Use of force,2025-12-01T05:00:00,2025-12-01T05:00:00,IA2025-0753,Completed,Exonerated,Yes,Affect Lawful Arrest,No,Yes,Mentally unstable,Complainant,Male,Black,26-35,2025,Physical Force
+1093,Use of force,2025-12-01T05:00:00,2025-12-01T05:00:00,IA2025-0753,Completed,Exonerated,Yes,Affect Lawful Arrest,No,Yes,Mentally unstable,Complainant,Male,Black,26-35,2025,Physical Force
+1094,Use of force,2025-12-02T05:00:00,2025-12-02T05:00:00,IA2025-0755,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Alcohol,Complainant,Female,Black,>55,2025,Physical Force
+1095,Use of force,2025-12-03T05:00:00,2025-12-03T05:00:00,IA2025-0738,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,,Complainant,Male,White,36-45,2025,Taser
+1096,Use of force,2025-11-17T05:00:00,2025-11-17T05:00:00,IA2025-0760,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Taser
+1097,Use of force,2025-11-17T05:00:00,2025-11-17T05:00:00,IA2025-0760,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Taser
+1098,Use of force,,2025-12-14T05:00:00,IA2025-0801,Completed,Exonerated,Yes,Affect Lawful Arrest,No,Yes,None detected,Complainant,Male,Hispanic,36-45,,Physical Force
+1099,Use of force,,2025-12-14T05:00:00,IA2025-0801,Completed,Exonerated,Yes,Affect Lawful Arrest,No,Yes,None detected,Complainant,Male,Hispanic,36-45,,Taser
+1100,Use of force,2025-12-29T05:00:00,2025-12-29T05:00:00,IA2025-0774,Completed,Exonerated,No,Stop Subject Flight,Yes,No,None detected,Complainant,Male,Black,18-25,2025,Physical Force
+1101,Use of force,2025-12-23T05:00:00,2025-12-23T05:00:00,IA2025-0808,Completed,Exonerated,Yes,Affect Lawful Arrest,No,No,Alcohol,Complainant,Male,Black,18-25,2025,Physical Force
+1102,Use of force,2025-12-30T05:00:00,2025-12-30T05:00:00,IA2025-0778,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,Other,2025,Taser
+1105,Use of force,2025-12-30T05:00:00,2025-12-30T05:00:00,IA2025-0814,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,26-35,2025,Physical Force
+1106,Use of force,2025-12-30T05:00:00,2025-12-30T05:00:00,IA2025-0814,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,26-35,2025,Physical Force
+1107,Use of force,2025-12-30T05:00:00,2025-12-30T05:00:00,IA2025-0814,Completed,Exonerated,Yes,Affect Lawful Arrest,Yes,No,Unknown,Complainant,Male,Black,26-35,2025,Physical Force
